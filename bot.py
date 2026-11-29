@@ -37,6 +37,23 @@ CATS = {  # kalit: (emoji, uz, ru, hashtag)
     "other": ("📦", "Boshqa", "Другое", "boshqa"),
 }
 
+REGIONS = {  # kalit: (uz, ru, hashtag)
+    "tashkent": ("Toshkent shahri", "Ташкент (город)", "Toshkent"),
+    "tashobl": ("Toshkent viloyati", "Ташкентская обл.", "Toshkent_viloyati"),
+    "samarkand": ("Samarqand", "Самарканд", "Samarqand"),
+    "bukhara": ("Buxoro", "Бухара", "Buxoro"),
+    "andijan": ("Andijon", "Андижан", "Andijon"),
+    "fergana": ("Farg'ona", "Фергана", "Fargona"),
+    "namangan": ("Namangan", "Наманган", "Namangan"),
+    "kashkadarya": ("Qashqadaryo", "Кашкадарья", "Qashqadaryo"),
+    "surkhandarya": ("Surxondaryo", "Сурхандарья", "Surxondaryo"),
+    "khorezm": ("Xorazm", "Хорезм", "Xorazm"),
+    "navoi": ("Navoiy", "Навои", "Navoiy"),
+    "jizzakh": ("Jizzax", "Джизак", "Jizzax"),
+    "syrdarya": ("Sirdaryo", "Сырдарья", "Sirdaryo"),
+    "karakalpak": ("Qoraqalpog'iston", "Каракалпакстан", "Qoraqalpogiston"),
+}
+
 T = {
     "uz": {
         "lang_prompt": "Tilni tanlang / Выберите язык",
@@ -52,6 +69,13 @@ T = {
         "ask_title": "Nima sotmoqchisiz? Qisqa nom yozing (masalan: iPhone 13, 128 GB).",
         "ask_cat": "Toifani tanlang:",
         "ask_price": "Narxini yozing (masalan: 5 000 000 so'm yoki kelishiladi).",
+        "ask_reg": "Qaysi viloyat / shahar? Tanlang:",
+        "btn_city": "📍 Shahar bo'yicha",
+        "city_pick": "📍 Viloyat / shaharni tanlang:",
+        "city_cat": "📍 {r}\nToifani tanlang:",
+        "city_all": "📋 Hammasi",
+        "city_empty": "Bu yerda hozircha e'lonlar yo'q.",
+        "city_list": "📍 {r} · {c}\nSo'nggi e'lonlar (bosing — kanalda ochiladi):",
         "ask_addr": "Manzilni yozing (shahar, tuman, ko'cha).",
         "ask_svc": "Xizmat qayerda ko'rsatiladi?",
         "svc_visit": "🚚 Uyga chiqaman", "svc_shop": "🏢 Ustaxona / ofisda", "svc_both": "🚚+🏢 Ikkalasi ham",
@@ -77,7 +101,7 @@ T = {
         "sold_label": "✅ SOTILDI",
         "vip_wait": "⏳ {n} soat ichidagi e'lon limiti ({m} ta) tugadi. Keyinroq urinib ko'ring.",
         "st_live": "🟢 kanalda", "st_pending": "⏳ tekshiruvda", "st_waiting": "👥 taklif kutilmoqda",
-        "sold_short": "Sotildi", "f_title": "Nomi", "f_price": "Narxi", "f_addr": "Manzil", "f_land": "Mo'ljal", "f_cat": "Toifa",
+        "sold_short": "Sotildi", "f_title": "Nomi", "f_price": "Narxi", "f_addr": "Manzil", "f_reg": "Viloyat", "f_land": "Mo'ljal", "f_cat": "Toifa",
         "edit_pick": "Nimani o'zgartiramiz?\n(Rasm yoki videoni o'zgartirish uchun e'lonni 🗑 o'chirib, qaytadan bering.)",
         "edit_ask": "Yangi qiymatni yozing:",
         "edit_done": "✅ E'lon yangilandi.",
@@ -98,6 +122,13 @@ T = {
         "ask_title": "Что продаёте? Напишите короткое название (например: iPhone 13, 128 GB).",
         "ask_cat": "Выберите категорию:",
         "ask_price": "Напишите цену (например: 5 000 000 сум или договорная).",
+        "ask_reg": "Какая область / город? Выберите:",
+        "btn_city": "📍 По городам",
+        "city_pick": "📍 Выберите область / город:",
+        "city_cat": "📍 {r}\nВыберите категорию:",
+        "city_all": "📋 Все",
+        "city_empty": "Пока здесь нет объявлений.",
+        "city_list": "📍 {r} · {c}\nПоследние объявления (нажмите — откроется в канале):",
         "ask_addr": "Напишите адрес (город, район, улица).",
         "ask_svc": "Где вы оказываете услугу?",
         "svc_visit": "🚚 Выезжаю к клиенту", "svc_shop": "🏢 В мастерской / офисе", "svc_both": "🚚+🏢 И то и другое",
@@ -123,7 +154,7 @@ T = {
         "sold_label": "✅ ПРОДАНО",
         "vip_wait": "⏳ Лимит объявлений за {n} ч ({m} шт.) исчерпан. Попробуйте позже.",
         "st_live": "🟢 в канале", "st_pending": "⏳ на проверке", "st_waiting": "👥 ждёт приглашений",
-        "sold_short": "Продано", "f_title": "Название", "f_price": "Цена", "f_addr": "Адрес", "f_land": "Ориентир", "f_cat": "Категория",
+        "sold_short": "Продано", "f_title": "Название", "f_price": "Цена", "f_addr": "Адрес", "f_reg": "Область", "f_land": "Ориентир", "f_cat": "Категория",
         "edit_pick": "Что меняем?\n(Чтобы изменить фото или видео, 🗑 удалите объявление и подайте заново.)",
         "edit_ask": "Напишите новое значение:",
         "edit_done": "✅ Объявление обновлено.",
@@ -218,7 +249,7 @@ def ensure_admin():
 # ---------------------------------------------------------------- klaviaturalar
 def menu_kb(uid):
     return {"keyboard": [[{"text": tr(uid, "btn_new")}], [{"text": tr(uid, "btn_my")}, {"text": tr(uid, "btn_link")}],
-                         [{"text": tr(uid, "btn_lang")}]], "resize_keyboard": True}
+                         [{"text": tr(uid, "btn_city")}, {"text": tr(uid, "btn_lang")}]], "resize_keyboard": True}
 
 
 def cancel_kb(uid):
@@ -446,6 +477,9 @@ def build_caption(ad, phone=None, sold=False):
         lines.append("🚚 Uyga chiqib xizmat ko'rsatadi / Выезд к клиенту")
     if svc == "shop":
         lines.append("🏢 Ustaxona / ofisda / В мастерской (офисе)")
+    rg = REGIONS.get(ad.get("reg"))
+    if rg:
+        lines.append(f"🗺 Hudud / Регион: {e(rg[0])}")
     if ad.get("addr"):
         lines.append(f"📍 Manzil: {e(ad['addr'])}")
     if ad.get("land"):
@@ -453,7 +487,7 @@ def build_caption(ad, phone=None, sold=False):
     lines.append(f"📞 Tel: {e(phone)}")
     if ad.get("uname"):
         lines.append(f"✍️ Telegram: @{e(ad['uname'])}")
-    lines += ["", f"#{tag}", foot]
+    lines += ["", f"#{tag}" + (f" #{rg[2]}" if rg else ""), foot]
     return "\n".join(lines)
 
 
@@ -480,6 +514,62 @@ def cat_kb(uid, prefix="ct:"):
     if row:
         rows.append(row)
     return {"inline_keyboard": rows}
+
+
+def reg_kb(uid, prefix="rg:"):
+    idx = 0 if (user(uid).get("lang") or "uz") == "uz" else 1
+    rows, row = [], []
+    for k, v in REGIONS.items():
+        row.append({"text": v[idx], "callback_data": f"{prefix}{k}"})
+        if len(row) == 2:
+            rows.append(row)
+            row = []
+    if row:
+        rows.append(row)
+    return {"inline_keyboard": rows}
+
+
+def after_region(uid, d):
+    """Viloyat tanlangach: manzil so'raladi (uyga chiqadigan xizmat bo'lsa — manzilsiz, to'g'ridan-to'g'ri foto/videoga)."""
+    if d.get("svc") == "visit":
+        d["addr"], d["land"], d["step"] = "", "", "photos"
+        return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
+    d["step"] = "addr"
+    say(uid, "ask_addr_shop" if d.get("cat") == "service" else "ask_addr")
+
+
+def live_url(ad):
+    return f"{CHANNEL_LINK}/{ad['chan_ids'][0]}" if CHANNEL_LINK and ad.get("chan_ids") else None
+
+
+def city_cat_kb(uid, reg):
+    idx = 1 if (user(uid).get("lang") or "uz") == "uz" else 2
+    cnt = {}
+    for a in S["ads"].values():
+        if a["status"] == "live" and a.get("reg") == reg:
+            cnt[a["cat"]] = cnt.get(a["cat"], 0) + 1
+    rows, row = [[{"text": f"{tr(uid, 'city_all')} ({sum(cnt.values())})", "callback_data": f"bc:{reg}:all"}]], []
+    for k, v in CATS.items():
+        row.append({"text": f"{v[0]} {v[idx]} ({cnt.get(k, 0)})", "callback_data": f"bc:{reg}:{k}"})
+        if len(row) == 2:
+            rows.append(row)
+            row = []
+    if row:
+        rows.append(row)
+    rows.append([{"text": "⬅️", "callback_data": "bk"}])
+    return {"inline_keyboard": rows}
+
+
+def city_list(uid, reg, cat):
+    ads = [a for a in S["ads"].values() if a["status"] == "live" and a.get("reg") == reg and (cat == "all" or a["cat"] == cat) and live_url(a)][-12:][::-1]
+    if not ads:
+        return say(uid, "city_empty")
+    ridx = 0 if (user(uid).get("lang") or "uz") == "uz" else 1
+    cidx = 1 if ridx == 0 else 2
+    cname = tr(uid, "city_all") if cat == "all" else CATS[cat][cidx]
+    rows = [[{"text": f"{CATS[a['cat']][0]} {a['title'][:30]} — {a['price'][:20]}", "url": live_url(a)}] for a in ads]
+    api("sendMessage", chat_id=int(uid), text=tr(uid, "city_list", r=REGIONS[reg][ridx], c=cname),
+        reply_markup={"inline_keyboard": rows})
 
 
 def svc_kb(uid):
@@ -511,8 +601,8 @@ def draft_message(uid, m):
             if d.get("cat") == "service":
                 d["step"] = "svc"
                 return say(uid, "ask_svc", kb=svc_kb(uid))
-            d["step"] = "addr"
-            return say(uid, "ask_addr")
+            d["step"] = "reg"
+            return say(uid, "ask_reg", kb=reg_kb(uid))
         if step == "addr":
             d["step"] = "land"
             return say(uid, "ask_land")
@@ -522,6 +612,8 @@ def draft_message(uid, m):
         return say(uid, "ask_cat", kb=cat_kb(uid))
     if step == "svc":
         return say(uid, "ask_svc", kb=svc_kb(uid))
+    if step == "reg":
+        return say(uid, "ask_reg", kb=reg_kb(uid))
     if step == "photos":
         if m.get("photo") or m.get("video"):
             if len(d["photos"]) < MAX_PHOTOS:
@@ -551,7 +643,7 @@ def submit_ad(uid, m, phone):
     aid = str(S["next_id"])
     S["next_id"] += 1
     ad = {"uid": str(uid), "uname": (m["from"].get("username") or ""), "title": d["title"], "cat": d["cat"], "price": d["price"],
-          "addr": d.get("addr", ""), "land": d.get("land", ""), "svc": d.get("svc"), "photos": d["photos"], "status": "waiting", "ts": int(now),
+          "reg": d.get("reg"), "addr": d.get("addr", ""), "land": d.get("land", ""), "svc": d.get("svc"), "photos": d["photos"], "status": "waiting", "ts": int(now),
           "fname": m["from"].get("first_name") or "",
           "phone_enc": FERNET.encrypt(phone.encode()).decode(), "chan_ids": [], "group": None}
     S["ads"][aid] = ad
@@ -665,12 +757,28 @@ def on_callback(cb):
         d = S["drafts"].get(uid)
         if d and d["step"] == "svc" and data[3:] in ("visit", "shop", "both"):
             d["svc"] = data[3:]
-            if d["svc"] == "visit":  # manzil kerak emas: to'g'ridan-to'g'ri foto/videoga
-                d["addr"], d["land"], d["step"] = "", "", "photos"
-                say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
-            else:
-                d["step"] = "addr"
-                say(uid, "ask_addr_shop")
+            d["step"] = "reg"
+            say(uid, "ask_reg", kb=reg_kb(uid))
+    elif data.startswith("rg:"):
+        d = S["drafts"].get(uid)
+        if d and d["step"] == "reg" and data[3:] in REGIONS:
+            d["reg"] = data[3:]
+            after_region(uid, d)
+    elif data.startswith("er:"):
+        _, aid, reg = data.split(":")
+        if own_ad(uid, aid) and reg in REGIONS:
+            apply_edit(aid, "reg", reg)
+            say(uid, "edit_done", kb=menu_kb(uid))
+    elif data.startswith("br:"):
+        if data[3:] in REGIONS:
+            api("sendMessage", chat_id=int(uid), text=tr(uid, "city_cat", r=REGIONS[data[3:]][0 if (user(uid).get("lang") or "uz") == "uz" else 1]),
+                reply_markup=city_cat_kb(uid, data[3:]))
+    elif data.startswith("bc:"):
+        _, reg, cat = data.split(":")
+        if reg in REGIONS and (cat == "all" or cat in CATS):
+            city_list(uid, reg, cat)
+    elif data == "bk":
+        api("sendMessage", chat_id=int(uid), text=tr(uid, "city_pick"), reply_markup=reg_kb(uid, "br:"))
     elif data.startswith("ap:") and is_admin(uid):
         ok = publish(data[3:])
         api("editMessageReplyMarkup", chat_id=msg["chat"]["id"], message_id=msg["message_id"],
@@ -689,13 +797,16 @@ def on_callback(cb):
                      {"text": tr(uid, "f_price"), "callback_data": f"ef:{aid}:price"}],
                     [{"text": tr(uid, "f_addr"), "callback_data": f"ef:{aid}:addr"},
                      {"text": tr(uid, "f_land"), "callback_data": f"ef:{aid}:land"}],
-                    [{"text": tr(uid, "f_cat"), "callback_data": f"ef:{aid}:cat"}]]
+                    [{"text": tr(uid, "f_cat"), "callback_data": f"ef:{aid}:cat"},
+                     {"text": tr(uid, "f_reg"), "callback_data": f"ef:{aid}:reg"}]]
             say(uid, "edit_pick", kb={"inline_keyboard": rows})
     elif data.startswith("ef:"):
         _, aid, field = data.split(":")
         if own_ad(uid, aid):
             if field == "cat":
                 say(uid, "ask_cat", kb=cat_kb(uid, f"ec:{aid}:"))
+            elif field == "reg":
+                say(uid, "ask_reg", kb=reg_kb(uid, f"er:{aid}:"))
             elif field in EDIT_LIMITS:
                 S["edit"][uid] = {"ad": aid, "field": field}
                 say(uid, "edit_ask", kb=cancel_kb(uid))
@@ -869,6 +980,8 @@ def on_message(m):
                 return say(uid, "vip_wait", kb=menu_kb(uid), n=PASS_HOURS, m=PASS_ADS)
             say(uid, "warn", n=NEED, h=PASS_HOURS, m=PASS_ADS, k=len(avail_invited(uid)))
         return start_draft(uid)
+    if text in all_labels("btn_city"):
+        return say(uid, "city_pick", kb=reg_kb(uid, "br:"))
     if text in all_labels("btn_my"):
         return show_my(uid)
     if text in all_labels("btn_link"):
