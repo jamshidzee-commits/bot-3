@@ -1,5 +1,5 @@
 {
- "offset": 422275776,
+ "offset": 422275781,
  "next_id": 9,
  "admin": "339489226",
  "users": {
@@ -407,6 +407,14 @@
   "8283070351": {
    "step": "title",
    "photos": []
+  },
+  "6908278807": {
+   "step": "addr",
+   "photos": [],
+   "title": "Апол",
+   "cat": "estate",
+   "price": "Пролл",
+   "reg": "tashobl"
   }
  },
  "edit": {},
