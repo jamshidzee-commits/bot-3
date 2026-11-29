@@ -1,5 +1,5 @@
 {
- "offset": 422275673,
+ "offset": 422275678,
  "next_id": 7,
  "admin": "339489226",
  "users": {
@@ -319,7 +319,28 @@
   },
   "6908278807": {
    "step": "photos",
-   "photos": [],
+   "photos": [
+    {
+     "t": "video",
+     "f": "BAACAgIAAxkBAAIByGsL1r_TNXuhtAUmAw0Dwkx69nBuAALVowACgqFhSGF1jFJ8g-MWPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIByWsL1r9nLJEC70FGKwAB8K9oSRq8pAACOB9rG4KhYUhvQPLjoOWeagEAAwIAA3kAAz0E"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIBymsL1r9DVeK9atfXZsGhl4-5jDDtAAI5H2sbgqFhSNFKsT_9aazIAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIBy2sL1r_sAt_FSt8oAnluNzHgahAsAAI6H2sbgqFhSGNj7uUmJBW3AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIBzGsL1r8rkjz6kID6amUv_Tkg3sryAAI7H2sbgqFhSJcSKAkE0itJAQADAgADeQADPQQ"
+    }
+   ],
    "title": "Генератор сотилади, Rolf 5000i, куввати 4,5 kw гача",
    "cat": "electro",
    "price": "150$",
