@@ -1,6 +1,6 @@
 {
- "offset": 422275739,
- "next_id": 8,
+ "offset": 422275741,
+ "next_id": 9,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -94,7 +94,7 @@
    "unlocked": true,
    "used_inv": [],
    "pass_until": 1796026812.876909,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "ZaripovAbdugani",
    "fname": "Абдугани",
    "guide_seen": true
@@ -369,15 +369,16 @@
     "chat": -1005726577808,
     "msg": 27
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "1264389187": {
-   "step": "phone",
+  "8": {
+   "uid": "1264389187",
+   "uname": "ZaripovAbdugani",
+   "title": "Диска балон 205--55--16",
+   "cat": "auto",
+   "price": "1200000 сум",
+   "addr": "Янгийул шахар олтинобот м.ф.й аринтир хатамтой чойхонаси",
+   "land": "Мулжал Янгийул шахар кабристони",
+   "svc": null,
    "photos": [
     {
      "t": "photo",
@@ -388,11 +389,18 @@
      "f": "AgACAgIAAxkBAAIB5msL4G3GPo2i7iq9yustHQJkpuGrAAKRKmsbovJhSLS1sZprJWMoAQADAgADeQADPQQ"
     }
    ],
-   "title": "Диска балон 205--55--16",
-   "cat": "auto",
-   "price": "1200000 сум",
-   "addr": "Янгийул шахар олтинобот м.ф.й аринтир хатамтой чойхонаси",
-   "land": "Мулжал Янгийул шахар кабристони"
+   "status": "pending",
+   "ts": 1795941052,
+   "fname": "Абдугани",
+   "phone_enc": "gAAAAABrC-K87V4NMBQpN4cRMOt15qygQLJwWSt_ayB_UEfBBXGfINc8BVlhnnehLnJcwwXx6oQAwhx11I04Ug5xK3ujV3y8TQ==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
