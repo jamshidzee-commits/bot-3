@@ -1,5 +1,5 @@
 {
- "offset": 422275741,
+ "offset": 422275744,
  "next_id": 9,
  "admin": "339489226",
  "users": {
@@ -389,12 +389,18 @@
      "f": "AgACAgIAAxkBAAIB5msL4G3GPo2i7iq9yustHQJkpuGrAAKRKmsbovJhSLS1sZprJWMoAQADAgADeQADPQQ"
     }
    ],
-   "status": "pending",
+   "status": "live",
    "ts": 1795941052,
    "fname": "Абдугани",
    "phone_enc": "gAAAAABrC-K87V4NMBQpN4cRMOt15qygQLJwWSt_ayB_UEfBBXGfINc8BVlhnnehLnJcwwXx6oQAwhx11I04Ug5xK3ujV3y8TQ==",
-   "chan_ids": [],
-   "group": null
+   "chan_ids": [
+    38,
+    39
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 32
+   }
   }
  },
  "drafts": {
