@@ -1,5 +1,5 @@
 {
- "offset": 422275726,
+ "offset": 422275728,
  "next_id": 8,
  "admin": "339489226",
  "users": {
@@ -91,12 +91,13 @@
    "lang": "uz",
    "link": null,
    "invited": [],
-   "unlocked": false,
+   "unlocked": true,
    "used_inv": [],
-   "pass_until": 0,
+   "pass_until": 1796026812.876909,
    "pass_used": 0,
    "uname": "ZaripovAbdugani",
-   "fname": "Абдугани"
+   "fname": "Абдугани",
+   "guide_seen": true
   }
  },
  "ads": {
@@ -372,6 +373,10 @@
  },
  "drafts": {
   "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "1264389187": {
    "step": "title",
    "photos": []
   }
