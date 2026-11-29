@@ -1,6 +1,6 @@
 {
- "offset": 422275678,
- "next_id": 7,
+ "offset": 422275686,
+ "next_id": 8,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -46,7 +46,7 @@
     "3749536"
    ],
    "pass_until": 1796024113.4391234,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "Jimmyjim1212",
    "fname": "Jimmy",
    "vip": true,
@@ -310,15 +310,16 @@
     "chat": -1005726577808,
     "msg": 26
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "6908278807": {
-   "step": "photos",
+  "7": {
+   "uid": "6908278807",
+   "uname": "Jimmyjim1212",
+   "title": "Генератор сотилади, Rolf 5000i, куввати 4,5 kw гача",
+   "cat": "electro",
+   "price": "150$",
+   "addr": "Тошкент вилояти, Янгийўл шахар, Тараққиет кўчаси 42 а",
+   "land": "Массивдаги янги домлар рўпарасидаги махалла",
+   "svc": null,
    "photos": [
     {
      "t": "video",
@@ -341,11 +342,27 @@
      "f": "AgACAgIAAxkBAAIBzGsL1r8rkjz6kID6amUv_Tkg3sryAAI7H2sbgqFhSJcSKAkE0itJAQADAgADeQADPQQ"
     }
    ],
-   "title": "Генератор сотилади, Rolf 5000i, куввати 4,5 kw гача",
-   "cat": "electro",
-   "price": "150$",
-   "addr": "Тошкент вилояти, Янгийўл шахар, Тараққиет кўчаси 42 а",
-   "land": "Массивдаги янги домлар рўпарасидаги махалла"
+   "status": "live",
+   "ts": 1795938006,
+   "fname": "Jimmy",
+   "phone_enc": "gAAAAABrC9bWu3yv_RP8OJK4ukp5zNnhzNOWyFWvoX6ndBikzU4n3XGwHq8KC83zyAJNG-eheYF6n-9ovuEG0b4-Eb0a9Ev05Q==",
+   "chan_ids": [
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 27
+   }
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
