@@ -1,5 +1,5 @@
 {
- "offset": 422275735,
+ "offset": 422275739,
  "next_id": 8,
  "admin": "339489226",
  "users": {
@@ -377,12 +377,22 @@
    "photos": []
   },
   "1264389187": {
-   "step": "land",
-   "photos": [],
+   "step": "phone",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIB52sL4G0nfn_VkuTi5HJT-cXjEyIjAAKSKmsbovJhSOfc26ipmKD7AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIB5msL4G3GPo2i7iq9yustHQJkpuGrAAKRKmsbovJhSLS1sZprJWMoAQADAgADeQADPQQ"
+    }
+   ],
    "title": "Диска балон 205--55--16",
    "cat": "auto",
    "price": "1200000 сум",
-   "addr": "Янгийул шахар олтинобот м.ф.й аринтир хатамтой чойхонаси"
+   "addr": "Янгийул шахар олтинобот м.ф.й аринтир хатамтой чойхонаси",
+   "land": "Мулжал Янгийул шахар кабристони"
   }
  },
  "edit": {},
