@@ -1,5 +1,5 @@
 {
- "offset": 422275724,
+ "offset": 422275726,
  "next_id": 8,
  "admin": "339489226",
  "users": {
@@ -86,6 +86,17 @@
    "uname": "Baxtiyor0902",
    "fname": "Baxtiyor",
    "guide_seen": true
+  },
+  "1264389187": {
+   "lang": "uz",
+   "link": null,
+   "invited": [],
+   "unlocked": false,
+   "used_inv": [],
+   "pass_until": 0,
+   "pass_used": 0,
+   "uname": "ZaripovAbdugani",
+   "fname": "Абдугани"
   }
  },
  "ads": {
