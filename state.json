@@ -1,5 +1,5 @@
 {
- "offset": 422275731,
+ "offset": 422275734,
  "next_id": 8,
  "admin": "339489226",
  "users": {
@@ -377,8 +377,11 @@
    "photos": []
   },
   "1264389187": {
-   "step": "title",
-   "photos": []
+   "step": "addr",
+   "photos": [],
+   "title": "Диска балон 205--55--16",
+   "cat": "auto",
+   "price": "1200000 сум"
   }
  },
  "edit": {},
