@@ -1,6 +1,6 @@
 {
- "offset": 422275948,
- "next_id": 10,
+ "offset": 422275950,
+ "next_id": 11,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -447,16 +447,10 @@
     "chat": -1005726577808,
     "msg": 36
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "339489226": {
-   "step": "phone",
-   "photos": [],
+  "10": {
+   "uid": "339489226",
+   "uname": "",
    "title": "Род",
    "cat": "clothes",
    "price": "Рол",
@@ -466,7 +460,21 @@
    "loc": [
     41.129991,
     69.086624
-   ]
+   ],
+   "svc": null,
+   "photos": [],
+   "status": "pending",
+   "ts": 1796155730,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrDylSbeRvmuAZOpMVrQcvpjDWvJe6ANQkoke_YHEDIa9zJmkJvaoGrIjod0xVELKHy5Cro5SCzkdZgS9Fql5gdkLQvw==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
