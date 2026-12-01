@@ -1,5 +1,5 @@
 {
- "offset": 422275950,
+ "offset": 422275958,
  "next_id": 11,
  "admin": "339489226",
  "users": {
@@ -463,10 +463,9 @@
    ],
    "svc": null,
    "photos": [],
-   "status": "pending",
+   "status": "rejected",
    "ts": 1796155730,
    "fname": "Jamshid",
-   "phone_enc": "gAAAAABrDylSbeRvmuAZOpMVrQcvpjDWvJe6ANQkoke_YHEDIa9zJmkJvaoGrIjod0xVELKHy5Cro5SCzkdZgS9Fql5gdkLQvw==",
    "chan_ids": [],
    "group": null
   }
@@ -475,6 +474,15 @@
   "8283070351": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "addr",
+   "photos": [],
+   "title": "Пол",
+   "cat": "service",
+   "price": "Кол",
+   "svc": "both",
+   "reg": "kashkadarya"
   }
  },
  "edit": {},
