@@ -1,5 +1,5 @@
 {
- "offset": 422275912,
+ "offset": 422275920,
  "next_id": 10,
  "admin": "339489226",
  "users": {
@@ -455,11 +455,13 @@
    "photos": []
   },
   "339489226": {
-   "step": "svc",
+   "step": "land",
    "photos": [],
-   "title": "Прьлл",
-   "cat": "service",
-   "price": "Прол"
+   "title": "Полд",
+   "cat": "clothes",
+   "price": "Пролл",
+   "reg": "tashobl",
+   "addr": "Янгийул"
   }
  },
  "edit": {},
