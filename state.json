@@ -1,5 +1,5 @@
 {
- "offset": 422275962,
+ "offset": 422275967,
  "next_id": 12,
  "admin": "339489226",
  "users": {
@@ -484,10 +484,9 @@
    ],
    "svc": "both",
    "photos": [],
-   "status": "pending",
+   "status": "rejected",
    "ts": 1796155852,
    "fname": "Jamshid",
-   "phone_enc": "gAAAAABrDynMMZH3YIT0h9lXEkWnYYuEMBIvNlRTxgPuu7hVEIB8BDpe8cfsJdGgTJIb3ZwaW-HOxhJbFOy2laLDTQN-IuCV2A==",
    "chan_ids": [],
    "group": null
   }
