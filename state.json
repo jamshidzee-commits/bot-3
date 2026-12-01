@@ -1,5 +1,5 @@
 {
- "offset": 422275866,
+ "offset": 422275870,
  "next_id": 9,
  "admin": "339489226",
  "users": {
@@ -103,12 +103,13 @@
    "lang": "ru",
    "link": null,
    "invited": [],
-   "unlocked": false,
+   "unlocked": true,
    "used_inv": [],
-   "pass_until": 0,
+   "pass_until": 1796216690.459212,
    "pass_used": 0,
    "uname": "Santehnikboss",
-   "fname": "Plumbers"
+   "fname": "Plumbers",
+   "guide_seen": true
   }
  },
  "ads": {
@@ -426,6 +427,11 @@
    "cat": "estate",
    "price": "Пролл",
    "reg": "tashobl"
+  },
+  "8997158382": {
+   "step": "cat",
+   "photos": [],
+   "title": "Ремонт водонагревательй чистка аристонов"
   }
  },
  "edit": {},
