@@ -1,5 +1,5 @@
 {
- "offset": 422275861,
+ "offset": 422275866,
  "next_id": 9,
  "admin": "339489226",
  "users": {
@@ -98,6 +98,17 @@
    "uname": "ZaripovAbdugani",
    "fname": "Абдугани",
    "guide_seen": true
+  },
+  "8997158382": {
+   "lang": "ru",
+   "link": null,
+   "invited": [],
+   "unlocked": false,
+   "used_inv": [],
+   "pass_until": 0,
+   "pass_used": 0,
+   "uname": "Santehnikboss",
+   "fname": "Plumbers"
   }
  },
  "ads": {
