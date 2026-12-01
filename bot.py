@@ -80,7 +80,8 @@ T = {
         "ask_svc": "Xizmat qayerda ko'rsatiladi?",
         "svc_visit": "🚚 Uyga chiqaman", "svc_shop": "🏢 Ustaxona / ofisda", "svc_both": "🚚+🏢 Ikkalasi ham",
         "ask_addr_shop": "Ustaxona / ofis manzilini yozing (shahar, tuman, ko'cha).",
-        "ask_land": "Mo'ljalni yozing (masalan: bozor yonida).",
+        "ask_land": "Mo'ljalni yozing (masalan: bozor yonida) yoki pastdagi tugma orqali joylashuvni yuboring.",
+        "btn_loc": "📍 Joylashuvni yuborish", "map_link": "Xaritada / На карте",
         "ask_photo": "Rasm yoki video yuboring (jami {m} tagacha). Tugagach «✅ Tayyor» tugmasini bosing.",
         "photo_ok": "Qabul qilindi: {k}/{m}",
         "need_photo": "Kamida 1 ta rasm yoki video yuboring.",
@@ -133,7 +134,8 @@ T = {
         "ask_svc": "Где вы оказываете услугу?",
         "svc_visit": "🚚 Выезжаю к клиенту", "svc_shop": "🏢 В мастерской / офисе", "svc_both": "🚚+🏢 И то и другое",
         "ask_addr_shop": "Напишите адрес мастерской / офиса (город, район, улица).",
-        "ask_land": "Напишите ориентир (например: возле рынка).",
+        "ask_land": "Напишите ориентир (например: возле рынка) или отправьте геолокацию кнопкой ниже.",
+        "btn_loc": "📍 Отправить локацию", "map_link": "Xaritada / На карте",
         "ask_photo": "Отправьте фото или видео (всего до {m}). Когда закончите, нажмите «✅ Готово».",
         "photo_ok": "Принято: {k}/{m}",
         "need_photo": "Отправьте хотя бы 1 фото или видео.",
@@ -258,6 +260,11 @@ def cancel_kb(uid):
 
 def photo_kb(uid):
     return {"keyboard": [[{"text": tr(uid, "btn_done")}], [{"text": tr(uid, "btn_cancel")}]], "resize_keyboard": True}
+
+
+def land_kb(uid):
+    return {"keyboard": [[{"text": tr(uid, "btn_loc"), "request_location": True}], [{"text": tr(uid, "btn_cancel")}]],
+            "resize_keyboard": True}
 
 
 def phone_kb(uid):
@@ -484,6 +491,8 @@ def build_caption(ad, phone=None, sold=False):
         lines.append(f"📍 Manzil: {e(ad['addr'])}")
     if ad.get("land"):
         lines.append(f"🧭 Mo'ljal: {e(ad['land'])}")
+    if ad.get("loc"):
+        lines.append(f'🗺 <a href="https://maps.google.com/?q={ad["loc"][0]},{ad["loc"][1]}">{T["uz"]["map_link"]}</a>')
     lines.append(f"📞 Tel: {e(phone)}")
     if ad.get("uname"):
         lines.append(f"✍️ Telegram: @{e(ad['uname'])}")
@@ -587,6 +596,11 @@ def draft_message(uid, m):
     d = S["drafts"][str(uid)]
     step = d["step"]
     text = (m.get("text") or "").strip()
+    if step == "land" and m.get("location"):  # mo'ljal o'rniga joylashuv
+        d["land"] = ""
+        d["loc"] = [round(m["location"]["latitude"], 6), round(m["location"]["longitude"], 6)]
+        d["step"] = "photos"
+        return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
     if step in ("title", "price", "addr", "land"):
         if not text:
             return say(uid, "text_only")
@@ -605,7 +619,7 @@ def draft_message(uid, m):
             return say(uid, "ask_reg", kb=reg_kb(uid))
         if step == "addr":
             d["step"] = "land"
-            return say(uid, "ask_land")
+            return say(uid, "ask_land", kb=land_kb(uid))
         d["step"] = "photos"
         return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
     if step == "cat":
@@ -651,7 +665,7 @@ def submit_ad(uid, m, phone):
     aid = str(S["next_id"])
     S["next_id"] += 1
     ad = {"uid": str(uid), "uname": (m["from"].get("username") or ""), "title": d["title"], "cat": d["cat"], "price": d["price"],
-          "reg": d.get("reg"), "addr": d.get("addr", ""), "land": d.get("land", ""), "svc": d.get("svc"), "photos": d["photos"], "status": "waiting", "ts": int(now),
+          "reg": d.get("reg"), "addr": d.get("addr", ""), "land": d.get("land", ""), "loc": d.get("loc"), "svc": d.get("svc"), "photos": d["photos"], "status": "waiting", "ts": int(now),
           "fname": m["from"].get("first_name") or "",
           "phone_enc": FERNET.encrypt(phone.encode()).decode(), "chan_ids": [], "group": None}
     S["ads"][aid] = ad
