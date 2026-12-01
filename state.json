@@ -1,5 +1,5 @@
 {
- "offset": 422275904,
+ "offset": 422275912,
  "next_id": 10,
  "admin": "339489226",
  "users": {
@@ -455,10 +455,11 @@
    "photos": []
   },
   "339489226": {
-   "step": "price",
+   "step": "svc",
    "photos": [],
-   "title": "Поллд",
-   "cat": "electro"
+   "title": "Прьлл",
+   "cat": "service",
+   "price": "Прол"
   }
  },
  "edit": {},
