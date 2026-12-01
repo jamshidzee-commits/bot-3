@@ -1,5 +1,5 @@
 {
- "offset": 422275879,
+ "offset": 422275883,
  "next_id": 10,
  "admin": "339489226",
  "users": {
@@ -434,12 +434,18 @@
      "f": "AgACAgIAAxkBAAICJ2sOxlKvENokEN7_3PmgV-eeY-FpAAI_G2sbsPZASMO3bWbHfFBVAQADAgADeQADPQQ"
     }
    ],
-   "status": "pending",
+   "status": "live",
    "ts": 1796130395,
    "fname": "Plumbers",
    "phone_enc": "gAAAAABrDsZbv4MQurs_oUfkGmSz-SKOgHC9xsNprGBkky3tvJ2PrkrHG8UWjTOK6u7Mgl9-sgF1cN2KaGsH960xLP1_N-KCug==",
-   "chan_ids": [],
-   "group": null
+   "chan_ids": [
+    42,
+    43
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 36
+   }
   }
  },
  "drafts": {
