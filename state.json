@@ -1,6 +1,6 @@
 {
- "offset": 422275870,
- "next_id": 9,
+ "offset": 422275879,
+ "next_id": 10,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -106,7 +106,7 @@
    "unlocked": true,
    "used_inv": [],
    "pass_until": 1796216690.459212,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "Santehnikboss",
    "fname": "Plumbers",
    "guide_seen": true
@@ -413,6 +413,33 @@
     "chat": -1005726577808,
     "msg": 32
    }
+  },
+  "9": {
+   "uid": "8997158382",
+   "uname": "Santehnikboss",
+   "title": "Ремонт водонагревательй чистка аристонов",
+   "cat": "service",
+   "price": "Договоримся",
+   "reg": "tashobl",
+   "addr": "",
+   "land": "",
+   "svc": "visit",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAICEWsOxepYPxAzXjhHBWmbW3at0IkjAAK3KmsbabR4SLdiMKMc5wrEAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAICJ2sOxlKvENokEN7_3PmgV-eeY-FpAAI_G2sbsPZASMO3bWbHfFBVAQADAgADeQADPQQ"
+    }
+   ],
+   "status": "pending",
+   "ts": 1796130395,
+   "fname": "Plumbers",
+   "phone_enc": "gAAAAABrDsZbv4MQurs_oUfkGmSz-SKOgHC9xsNprGBkky3tvJ2PrkrHG8UWjTOK6u7Mgl9-sgF1cN2KaGsH960xLP1_N-KCug==",
+   "chan_ids": [],
+   "group": null
   }
  },
  "drafts": {
@@ -427,11 +454,6 @@
    "cat": "estate",
    "price": "Пролл",
    "reg": "tashobl"
-  },
-  "8997158382": {
-   "step": "cat",
-   "photos": [],
-   "title": "Ремонт водонагревательй чистка аристонов"
   }
  },
  "edit": {},
