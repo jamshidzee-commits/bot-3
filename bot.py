@@ -82,7 +82,7 @@ T = {
         "ask_addr_shop": "Ustaxona / ofis manzilini yozing (shahar, tuman).",
         "ask_land": "Mo'ljalni yozing (masalan: bozor yonida) yoki pastdagi tugma orqali joylashuvni yuboring.",
         "btn_loc": "📍 Joylashuvni yuborish", "map_link": "Xaritada / На карте",
-        "ask_photo": "Rasm yoki video yuboring (jami {m} tagacha). Tugagach «✅ Tayyor» tugmasini bosing.",
+        "ask_photo": "Rasm yoki video yuboring (jami {m} tagacha). Rasm bo'lmasa — «✅ Tayyor» tugmasini bosing (rasmsiz ham bo'ladi).",
         "photo_ok": "Qabul qilindi: {k}/{m}",
         "need_photo": "Kamida 1 ta rasm yoki video yuboring.",
         "ask_phone": "Oxirgi qadam: telefon raqamingizni Telegram orqali tasdiqlang. Pastdagi tugmani bosing. Qo'lda yozilgan raqam qabul qilinmaydi.",
@@ -635,8 +635,6 @@ def draft_message(uid, m):
                                    else {"t": "video", "f": m["video"]["file_id"]})
             return say(uid, "photo_ok", k=len(d["photos"]), m=MAX_PHOTOS)
         if text in all_labels("btn_done"):
-            if not d["photos"]:
-                return say(uid, "need_photo")
             d["step"] = "phone"
             say(uid, "ask_phone", kb=phone_kb(uid))
             if is_admin(uid):
@@ -687,6 +685,12 @@ def submit_ad(uid, m, phone):
 def send_media(chat, items, caption=None, markup=None):
     """Bitta fayl bo'lsa sendPhoto/sendVideo, bir nechta bo'lsa albom. Xabar id'lari ro'yxatini qaytaradi."""
     kw = {"caption": caption, "parse_mode": "HTML"} if caption else {}
+    if not items:  # rasmsiz e'lon: oddiy matnli post
+        if not caption:
+            return []
+        r = api("sendMessage", chat_id=chat, text=caption, parse_mode="HTML", disable_web_page_preview=True,
+                **({"reply_markup": markup} if markup else {}))
+        return [r["message_id"]] if r else []
     if len(items) == 1:
         x = items[0]
         if markup:  # tugma faqat bitta fayldan iborat postga qo'yiladi (albomga Telegram ruxsat bermaydi)
@@ -745,16 +749,23 @@ def reject(aid, reason):
     say(ad["uid"], "rejected", reason=reason or "-")
 
 
+def edit_post(ad, chat, mid, cap, markup=None):
+    """Rasmli postda — izoh, rasmsiz (matnli) postda — matnni tahrirlaydi."""
+    kw = {"reply_markup": markup} if markup is not None else {}
+    if ad.get("photos"):
+        return api("editMessageCaption", chat_id=chat, message_id=mid, caption=cap, parse_mode="HTML", **kw)
+    return api("editMessageText", chat_id=chat, message_id=mid, text=cap, parse_mode="HTML", disable_web_page_preview=True, **kw)
+
+
 def mark_sold(aid, uid):
     ad = S["ads"].get(aid)
     if not ad or ad["uid"] != str(uid) or ad["status"] != "live":
         return False
     cap = build_caption(ad, sold=True)
-    api("editMessageCaption", chat_id=CHANNEL, message_id=ad["chan_ids"][0], caption=cap, parse_mode="HTML",
-        reply_markup=SELL_MARKUP if len(ad["chan_ids"]) == 1 else {"inline_keyboard": []})
+    edit_post(ad, CHANNEL, ad["chan_ids"][0], cap, SELL_MARKUP if len(ad["chan_ids"]) == 1 else {"inline_keyboard": []})
     g = ad.get("group")  # muhokama guruhidagi nusxa (imkon bo'lsa)
     if g:
-        api("editMessageCaption", chat_id=g["chat"], message_id=g["msg"], caption=cap, parse_mode="HTML")
+        edit_post(ad, g["chat"], g["msg"], cap)
     ad["status"] = "sold"
     ad.pop("phone_enc", None)
     return True
@@ -880,11 +891,10 @@ def ad_phone(ad):
 def refresh_live(aid):
     ad = S["ads"][aid]
     cap = build_caption(ad, ad_phone(ad))
-    kw = {"reply_markup": SELL_MARKUP} if len(ad["chan_ids"]) == 1 else {}
-    api("editMessageCaption", chat_id=CHANNEL, message_id=ad["chan_ids"][0], caption=cap, parse_mode="HTML", **kw)
+    edit_post(ad, CHANNEL, ad["chan_ids"][0], cap, SELL_MARKUP if len(ad["chan_ids"]) == 1 else None)
     g = ad.get("group")
     if g:
-        api("editMessageCaption", chat_id=g["chat"], message_id=g["msg"], caption=cap, parse_mode="HTML")
+        edit_post(ad, g["chat"], g["msg"], cap)
 
 
 def apply_edit(aid, field, value):
