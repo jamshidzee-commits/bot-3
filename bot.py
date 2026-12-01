@@ -624,10 +624,18 @@ def draft_message(uid, m):
             if not d["photos"]:
                 return say(uid, "need_photo")
             d["step"] = "phone"
-            return say(uid, "ask_phone", kb=phone_kb(uid))
+            say(uid, "ask_phone", kb=phone_kb(uid))
+            if is_admin(uid):
+                api("sendMessage", chat_id=uid, text="👑 Admin: boshqa odam nomidan bo'lsa — raqamni qo'lda yozing (masalan +998901234567).\nАдмин: если подаёте за другого — напишите номер вручную.")
+            return
         return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
     if step == "phone":
         c = m.get("contact")
+        digits = re.sub(r"\D", "", text)
+        if is_admin(uid) and not c and len(digits) >= 9:  # admin: raqamni qo'lda yozadi — boshqa odamning e'loni, admin @username'i ko'rsatilmaydi
+            ph = "+" + (digits if len(digits) > 9 else "998" + digits)
+            m2 = dict(m); m2["from"] = {**m["from"], "username": ""}
+            return submit_ad(uid, m2, ph)
         if not c or str(c.get("user_id")) != str(m["from"]["id"]):
             return say(uid, "bad_contact", kb=phone_kb(uid))
         return submit_ad(uid, m, norm_phone(c["phone_number"]))
