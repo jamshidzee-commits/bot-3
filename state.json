@@ -1,5 +1,5 @@
 {
- "offset": 422275920,
+ "offset": 422275928,
  "next_id": 10,
  "admin": "339489226",
  "users": {
@@ -455,13 +455,18 @@
    "photos": []
   },
   "339489226": {
-   "step": "land",
+   "step": "photos",
    "photos": [],
-   "title": "Полд",
-   "cat": "clothes",
-   "price": "Пролл",
-   "reg": "tashobl",
-   "addr": "Янгийул"
+   "title": "Прлд",
+   "cat": "auto",
+   "price": "Ролд",
+   "reg": "bukhara",
+   "addr": "Аро",
+   "land": "",
+   "loc": [
+    41.129991,
+    69.086624
+   ]
   }
  },
  "edit": {},
