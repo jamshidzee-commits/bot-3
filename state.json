@@ -1,6 +1,6 @@
 {
- "offset": 422275958,
- "next_id": 11,
+ "offset": 422275962,
+ "next_id": 12,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -468,21 +468,34 @@
    "fname": "Jamshid",
    "chan_ids": [],
    "group": null
+  },
+  "11": {
+   "uid": "339489226",
+   "uname": "",
+   "title": "Пол",
+   "cat": "service",
+   "price": "Кол",
+   "reg": "kashkadarya",
+   "addr": "Ролдп",
+   "land": "",
+   "loc": [
+    41.130034,
+    69.086183
+   ],
+   "svc": "both",
+   "photos": [],
+   "status": "pending",
+   "ts": 1796155852,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrDynMMZH3YIT0h9lXEkWnYYuEMBIvNlRTxgPuu7hVEIB8BDpe8cfsJdGgTJIb3ZwaW-HOxhJbFOy2laLDTQN-IuCV2A==",
+   "chan_ids": [],
+   "group": null
   }
  },
  "drafts": {
   "8283070351": {
    "step": "title",
    "photos": []
-  },
-  "339489226": {
-   "step": "addr",
-   "photos": [],
-   "title": "Пол",
-   "cat": "service",
-   "price": "Кол",
-   "svc": "both",
-   "reg": "kashkadarya"
   }
  },
  "edit": {},
