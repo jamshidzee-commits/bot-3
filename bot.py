@@ -543,8 +543,8 @@ def after_region(uid, d):
     if d.get("svc") == "visit":
         d["addr"], d["land"], d["step"] = "", "", "photos"
         return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
-    d["addr"], d["step"] = "", "land"  # manzil so'ralmaydi: viloyatdan keyin to'g'ridan-to'g'ri mo'ljal yoki joylashuv
-    say(uid, "ask_land", kb=land_kb(uid))
+    d["step"] = "addr"
+    say(uid, "ask_addr_shop" if d.get("cat") == "service" else "ask_addr")
 
 
 def live_url(ad):
