@@ -1,5 +1,5 @@
 {
- "offset": 422275901,
+ "offset": 422275904,
  "next_id": 10,
  "admin": "339489226",
  "users": {
@@ -15,7 +15,8 @@
    "pass_until": 0,
    "pass_used": 0,
    "uname": "jamzee",
-   "fname": "Jamshid"
+   "fname": "Jamshid",
+   "guide_seen": true
   },
   "6908278807": {
    "lang": "uz",
@@ -452,6 +453,12 @@
   "8283070351": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "price",
+   "photos": [],
+   "title": "Поллд",
+   "cat": "electro"
   }
  },
  "edit": {},
