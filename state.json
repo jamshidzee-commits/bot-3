@@ -1,5 +1,5 @@
 {
- "offset": 422275940,
+ "offset": 422275948,
  "next_id": 10,
  "admin": "339489226",
  "users": {
@@ -453,6 +453,20 @@
   "8283070351": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "phone",
+   "photos": [],
+   "title": "Род",
+   "cat": "clothes",
+   "price": "Рол",
+   "reg": "fergana",
+   "addr": "Ромп",
+   "land": "",
+   "loc": [
+    41.129991,
+    69.086624
+   ]
   }
  },
  "edit": {},
