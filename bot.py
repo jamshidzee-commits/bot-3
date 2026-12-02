@@ -59,7 +59,7 @@ T = {
         "lang_prompt": "Tilni tanlang / Выберите язык",
         "welcome": "Assalomu alaykum! 👋\nBu yerda e'lon berishingiz mumkin. Pastdagi tugmalardan foydalaning.",
         "btn_new": "➕ E'lon berish", "btn_my": "📋 E'lonlarim", "btn_link": "🔗 Taklif havolam", "btn_lang": "🌐 Til / Язык",
-        "btn_share": "📤 Do'stlarga yuborish", "btn_cancel": "❌ Bekor qilish", "btn_done": "✅ Tayyor", "btn_phone": "📞 Raqamni yuborish",
+        "btn_share": "📤 Do'stlarga yuborish", "btn_cancel": "❌ Bekor qilish", "btn_skip": "⏭ O'tkazib yuborish", "btn_done": "✅ Tayyor", "btn_phone": "📞 Raqamni yuborish",
         "locked": "🔒 E'lon berish uchun kanalga {n} ta odamni taklif qiling.\n\nSizning havolangiz:\n{link}\n\nHozircha: {k}/{n}\nOdamlar shu havola orqali kanalga qo'shilishi va kanalda qolishi kerak.",
         "unlocked": "🎉 Tabriklaymiz! {n} ta odam qo'shildi. Endi {h} soat ichida {m} tagacha e'lon berishingiz mumkin. Keyin yana e'lon berish uchun qaytadan {n} ta yangi odam taklif qilish kerak.",
         "warn": "ℹ️ Eslatma: kanalga {n} ta odamni taklif qilsangiz, {h} soat ichida {m} tagacha e'lon bera olasiz (hozircha {k}/{n}). Avval formani to'ldiring, odamlar qo'shilgach e'lon avtomatik tekshirishga ketadi.",
@@ -82,6 +82,7 @@ T = {
         "ask_addr_shop": "Ustaxona / ofis manzilini yozing (shahar, tuman).",
         "ask_land": "Mo'ljalni yozing (masalan: bozor yonida) yoki pastdagi tugma orqali joylashuvni yuboring.",
         "btn_loc": "📍 Joylashuvni yuborish", "map_link": "Xaritada / На карте",
+        "ask_info": "Qo'shimcha ma'lumot yozing (masalan: holati, sabab, kelishuv mumkinligi) yoki «⏭ O'tkazib yuborish» tugmasini bosing.",
         "ask_photo": "Rasm yoki video yuboring (jami {m} tagacha). Rasm bo'lmasa — «✅ Tayyor» tugmasini bosing (rasmsiz ham bo'ladi).",
         "photo_ok": "Qabul qilindi: {k}/{m}",
         "need_photo": "Kamida 1 ta rasm yoki video yuboring.",
@@ -113,7 +114,7 @@ T = {
         "lang_prompt": "Tilni tanlang / Выберите язык",
         "welcome": "Здравствуйте! 👋\nЗдесь можно подать объявление. Пользуйтесь кнопками ниже.",
         "btn_new": "➕ Подать объявление", "btn_my": "📋 Мои объявления", "btn_link": "🔗 Моя ссылка", "btn_lang": "🌐 Til / Язык",
-        "btn_share": "📤 Отправить друзьям", "btn_cancel": "❌ Отмена", "btn_done": "✅ Готово", "btn_phone": "📞 Отправить номер",
+        "btn_share": "📤 Отправить друзьям", "btn_cancel": "❌ Отмена", "btn_skip": "⏭ Пропустить", "btn_done": "✅ Готово", "btn_phone": "📞 Отправить номер",
         "locked": "🔒 Чтобы подать объявление, пригласите в канал {n} человек.\n\nВаша ссылка:\n{link}\n\nПока: {k}/{n}\nЛюди должны вступить в канал по этой ссылке и остаться в нём.",
         "unlocked": "🎉 Поздравляем! Вступили {n} человек. Теперь в течение {h} часов можно подать до {m} объявлений. Чтобы подавать дальше, нужно снова пригласить {n} новых человек.",
         "warn": "ℹ️ Напоминание: если пригласите в канал {n} человек, то в течение {h} часов сможете подать до {m} объявлений (пока {k}/{n}). Сначала заполните форму, а когда люди вступят, объявление автоматически уйдёт на проверку.",
@@ -136,6 +137,7 @@ T = {
         "ask_addr_shop": "Напишите адрес мастерской / офиса (город, район).",
         "ask_land": "Напишите ориентир (например: возле рынка) или отправьте геолокацию кнопкой ниже.",
         "btn_loc": "📍 Отправить локацию", "map_link": "Xaritada / На карте",
+        "ask_info": "Напишите дополнительную информацию (например: состояние, причина продажи, торг) или нажмите «⏭ Пропустить».",
         "ask_photo": "Отправьте фото или видео (всего до {m}). Когда закончите, нажмите «✅ Готово».",
         "photo_ok": "Принято: {k}/{m}",
         "need_photo": "Отправьте хотя бы 1 фото или видео.",
@@ -260,6 +262,15 @@ def cancel_kb(uid):
 
 def photo_kb(uid):
     return {"keyboard": [[{"text": tr(uid, "btn_done")}], [{"text": tr(uid, "btn_cancel")}]], "resize_keyboard": True}
+
+
+def skip_kb(uid):
+    return {"keyboard": [[{"text": tr(uid, "btn_skip")}], [{"text": tr(uid, "btn_cancel")}]], "resize_keyboard": True}
+
+
+def to_info(uid, d):
+    d["step"] = "info"
+    return say(uid, "ask_info", kb=skip_kb(uid))
 
 
 def land_kb(uid):
@@ -493,6 +504,8 @@ def build_caption(ad, phone=None, sold=False):
         lines.append(f"🧭 Mo'ljal: {e(ad['land'])}")
     if ad.get("loc"):
         lines.append(f'🗺 <a href="https://maps.google.com/?q={ad["loc"][0]},{ad["loc"][1]}">{T["uz"]["map_link"]}</a>')
+    if ad.get("info"):
+        lines.append(f"ℹ️ Qo'shimcha: {e(ad['info'])}")
     lines.append(f"📞 Tel: {e(phone)}")
     if ad.get("uname"):
         lines.append(f"✍️ Telegram: @{e(ad['uname'])}")
@@ -541,8 +554,8 @@ def reg_kb(uid, prefix="rg:"):
 def after_region(uid, d):
     """Viloyat tanlangach: manzil so'raladi (uyga chiqadigan xizmat bo'lsa — manzilsiz, to'g'ridan-to'g'ri foto/videoga)."""
     if d.get("svc") == "visit":
-        d["addr"], d["land"], d["step"] = "", "", "photos"
-        return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
+        d["addr"], d["land"] = "", ""
+        return to_info(uid, d)
     d["step"] = "addr"
     say(uid, "ask_addr_shop" if d.get("cat") == "service" else "ask_addr")
 
@@ -599,8 +612,7 @@ def draft_message(uid, m):
     if step == "land" and m.get("location"):  # mo'ljal o'rniga joylashuv
         d["land"] = ""
         d["loc"] = [round(m["location"]["latitude"], 6), round(m["location"]["longitude"], 6)]
-        d["step"] = "photos"
-        return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
+        return to_info(uid, d)
     if step in ("title", "price", "addr", "land"):
         if not text:
             return say(uid, "text_only")
@@ -620,6 +632,16 @@ def draft_message(uid, m):
         if step == "addr":
             d["step"] = "land"
             return say(uid, "ask_land", kb=land_kb(uid))
+        return to_info(uid, d)
+    if step == "info":
+        if text in all_labels("btn_skip"):
+            d["info"] = ""
+        elif not text:
+            return say(uid, "ask_info", kb=skip_kb(uid))
+        elif len(text) > 300:
+            return say(uid, "too_long", m=300)
+        else:
+            d["info"] = clean(text, 300)
         d["step"] = "photos"
         return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
     if step == "cat":
@@ -663,7 +685,7 @@ def submit_ad(uid, m, phone):
     aid = str(S["next_id"])
     S["next_id"] += 1
     ad = {"uid": str(uid), "uname": (m["from"].get("username") or ""), "title": d["title"], "cat": d["cat"], "price": d["price"],
-          "reg": d.get("reg"), "addr": d.get("addr", ""), "land": d.get("land", ""), "loc": d.get("loc"), "svc": d.get("svc"), "photos": d["photos"], "status": "waiting", "ts": int(now),
+          "reg": d.get("reg"), "addr": d.get("addr", ""), "land": d.get("land", ""), "loc": d.get("loc"), "info": d.get("info", ""), "svc": d.get("svc"), "photos": d["photos"], "status": "waiting", "ts": int(now),
           "fname": m["from"].get("first_name") or "",
           "phone_enc": FERNET.encrypt(phone.encode()).decode(), "chan_ids": [], "group": None}
     S["ads"][aid] = ad
