@@ -1,5 +1,5 @@
 {
- "offset": 422275991,
+ "offset": 422275994,
  "next_id": 12,
  "admin": "339489226",
  "users": {
@@ -497,12 +497,19 @@
    "photos": []
   },
   "339489226": {
-   "step": "addr",
-   "photos": [],
+   "step": "photos",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIC0msP1bZ7O27u7373951PD-Um8JX-AAKUIWsboqmBSKAfVSnKYGIJAQADAgADeQADPQQ"
+    }
+   ],
    "title": "🏡 УЙ СОТИЛАДИ! Уй 3 хонали, участка ери йўқ. Янгийўл шаҳри",
    "cat": "estate",
    "price": "24 000 у.е.",
-   "reg": "tashobl"
+   "reg": "tashobl",
+   "addr": "Заря маҳалласида жойлашган.",
+   "land": "Пул зарурлиги сабабли арзон нархда сотилмоқда. Уйнинг пулига 1 хонали квартирага алмаштириш ҳам мумкин."
   }
  },
  "edit": {},
