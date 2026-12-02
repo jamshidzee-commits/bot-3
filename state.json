@@ -1,6 +1,6 @@
 {
- "offset": 422276013,
- "next_id": 13,
+ "offset": 422276024,
+ "next_id": 14,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -528,15 +528,19 @@
    "fname": "Jamshid",
    "chan_ids": [],
    "group": null
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "339489226": {
-   "step": "photos",
+  "13": {
+   "uid": "339489226",
+   "uname": "",
+   "title": "УЙ СОТИЛАДИ! Уй 3 хонали, участка ери йўқ. Янгийўл шаҳри",
+   "cat": "estate",
+   "price": "24 000 у.е.",
+   "reg": "tashobl",
+   "addr": "Янгийўл шаҳри, Заря маҳалласида жойлашган.",
+   "land": "Пул зарурлиги сабабли арзон нархда сотилмоқда. Уйнинг пулига 1 хонали квартирага алмаштириш ҳам мумкин.",
+   "loc": null,
+   "info": "",
+   "svc": null,
    "photos": [
     {
      "t": "photo",
@@ -549,14 +553,37 @@
     {
      "t": "photo",
      "f": "AgACAgIAAxkBAAIC2GsP1dEHy6GZpfgfzgZoU7YK5tiIAAKXIWsboqmBSI0Z5BzbpkIgAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIC2msP1eM-5XxnbQABK2-fsYTvJUEAAf4AApghaxuiqYFIYCRRwkgFvGUBAAMCAAN5AAM9BA"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIC3GsP1fTfbdUMchenTECmMNJ3ww2MAAKZIWsboqmBSCO544mgKNFmAQADAgADeQADPQQ"
     }
    ],
-   "title": "УЙ СОТИЛАДИ! Уй 3 хонали, участка ери йўқ. Янгийўл шаҳри",
-   "cat": "estate",
-   "price": "24 000 у.е.",
-   "reg": "tashobl",
-   "addr": "Янгийўл шаҳри, Заря маҳалласида жойлашган.",
-   "land": "Пул зарурлиги сабабли арзон нархда сотилмоқда. Уйнинг пулига 1 хонали квартирага алмаштириш ҳам мумкин."
+   "status": "live",
+   "ts": 1796200356,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrD9ekt6roZHC1aRTgH7zG4knjindnZxUgJlFGpEPctIwZF9xLGPEvQMen1id5eowBveJS9b5MI1RwUzRXfmsoaJYu5w==",
+   "chan_ids": [
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 38
+   }
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
