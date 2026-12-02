@@ -1,5 +1,5 @@
 {
- "offset": 422276077,
+ "offset": 422276081,
  "next_id": 16,
  "admin": "339489226",
  "users": {
@@ -686,14 +686,24 @@
    "photos": []
   },
   "339489226": {
-   "step": "info",
-   "photos": [],
+   "step": "photos",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDbGsP3mcmVcuJYB8ScdvzqkmEIuBZAALJIWsboqmBSMJZ8v8EGBPCAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDbmsP3m1vhFORNgnAvswx_JmOdUbwAALKIWsboqmBSFIpoEO8j4YBAQADAgADeQADPQQ"
+    }
+   ],
    "title": "Янгийул Х Турсункулов да 5 сутих 7 та хона уй сотилади",
    "cat": "estate",
    "price": "37 000 у.е.",
    "reg": "tashobl",
    "addr": "Янгиюль, Ташкентская область",
-   "land": "Х Турсункулов МАРКАЗ МФЕ"
+   "land": "Х Турсункулов МАРКАЗ МФЕ",
+   "info": "Тош. вил, Янгийул тум, Х Турсункулов МАРКАЗ МФЕ, да 2 хона битган 5 хона битмаган кадастрли уй сотилади. 5 сутих. Газ,сув, ток, вай фай бор. мактаб бокча якин, махаллани ичи. Через банк хам сотамиз. ипадромга 25 км, М 39 трассага 3-4 км. уйга яхши материаллар ишлатилган."
   }
  },
  "edit": {},
