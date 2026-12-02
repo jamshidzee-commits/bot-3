@@ -1,6 +1,6 @@
 {
- "offset": 422276111,
- "next_id": 17,
+ "offset": 422276119,
+ "next_id": 18,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -738,15 +738,19 @@
     "chat": -1005726577808,
     "msg": 53
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "339489226": {
-   "step": "photos",
+  "17": {
+   "uid": "339489226",
+   "uname": "",
+   "title": "Onix LT 2 pazitisiya",
+   "cat": "auto",
+   "price": "8900$",
+   "reg": "tashobl",
+   "addr": "Ташкент, Алмазарский район",
+   "land": "Ташкент, Алмазарский район",
+   "loc": null,
+   "info": "Onix LT 2 pazitsiya Yili 2023 Prabegi 34000 km Kraskasi toza Yaxshi balon chexol poliklari bor",
+   "svc": null,
    "photos": [
     {
      "t": "photo",
@@ -769,13 +773,27 @@
      "f": "AgACAgIAAxkBAAIDnmsP355k13ohTeyid6NYFLGHL4yWAALfIWsboqmBSG97GKkTD4dWAQADAgADeAADPQQ"
     }
    ],
-   "title": "Onix LT 2 pazitisiya",
-   "cat": "auto",
-   "price": "8900$",
-   "reg": "tashobl",
-   "addr": "Ташкент, Алмазарский район",
-   "land": "Ташкент, Алмазарский район",
-   "info": "Onix LT 2 pazitsiya Yili 2023 Prabegi 34000 km Kraskasi toza Yaxshi balon chexol poliklari bor"
+   "status": "live",
+   "ts": 1796202423,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrD9-3kRHRsnKNy2tbymREIG-ZPTC9xpXwJJnow2FHBdt_IS4tRkN0Uv4bFX_HWKlO-j8Zd1CgX8unz26lagbWaZbrhw==",
+   "chan_ids": [
+    66,
+    67,
+    68,
+    69,
+    70
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 60
+   }
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
