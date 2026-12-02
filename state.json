@@ -1,5 +1,5 @@
 {
- "offset": 422276050,
+ "offset": 422276054,
  "next_id": 15,
  "admin": "339489226",
  "users": {
@@ -636,10 +636,14 @@
    "photos": []
   },
   "339489226": {
-   "step": "price",
+   "step": "info",
    "photos": [],
    "title": "Срочно сотилади ховли",
-   "cat": "estate"
+   "cat": "estate",
+   "price": "44 000 у.е.",
+   "reg": "tashobl",
+   "addr": "Янгиюль, Ташкентская область",
+   "land": "Саид ота"
   }
  },
  "edit": {},
