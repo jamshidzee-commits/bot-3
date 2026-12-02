@@ -1,5 +1,5 @@
 {
- "offset": 422276069,
+ "offset": 422276071,
  "next_id": 16,
  "admin": "339489226",
  "users": {
@@ -682,6 +682,10 @@
  },
  "drafts": {
   "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "339489226": {
    "step": "title",
    "photos": []
   }
