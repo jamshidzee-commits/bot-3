@@ -1,6 +1,6 @@
 {
- "offset": 422276138,
- "next_id": 18,
+ "offset": 422276142,
+ "next_id": 19,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -799,28 +799,42 @@
     "chat": -1005726577808,
     "msg": 60
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "339489226": {
-   "step": "photos",
-   "photos": [
-    {
-     "t": "photo",
-     "f": "AgACAgIAAxkBAAIDxmsQDvgMLjv7XKHmT28IIOMhbBAdAALlImsboqmBSPh3xPcbnniEAQADAgADeAADPQQ"
-    }
-   ],
+  "18": {
+   "uid": "339489226",
+   "uname": "",
    "title": "Жентра 2022 фулл комплект",
    "cat": "auto",
    "price": "6 200 у.е.",
    "reg": "tashobl",
    "addr": "Ташкент, Шайхантахурский район",
    "land": "Срочно",
-   "info": "Год выпуска: 2022 Пробег: 17 000 км Коробка передач: Автоматическая Цвет: Белый"
+   "loc": null,
+   "info": "Год выпуска: 2022 Пробег: 17 000 км Коробка передач: Автоматическая Цвет: Белый",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDxmsQDvgMLjv7XKHmT28IIOMhbBAdAALlImsboqmBSPh3xPcbnniEAQADAgADeAADPQQ"
+    }
+   ],
+   "status": "live",
+   "ts": 1796214606,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrEA9O6xjApsQR6MjeIYWHD6eymahxE1Ry7i2nv7DigFtV1SymKmt6DHj0MinLgcYR3fxvZGGCFtJF_0EaAVwg7ZYw1g==",
+   "chan_ids": [
+    71
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 65
+   }
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
