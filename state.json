@@ -1,5 +1,5 @@
 {
- "offset": 422276055,
+ "offset": 422276060,
  "next_id": 15,
  "admin": "339489226",
  "users": {
@@ -637,7 +637,28 @@
   },
   "339489226": {
    "step": "photos",
-   "photos": [],
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDQ2sP3P_pyaU1cmOiUPfAMsE3_8xVAALAIWsboqmBSP8T96WKVFvRAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDRWsP3QQDDV1ExTou25FI0XwKgDe0AALBIWsboqmBSFrWrYYOgNXZAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDR2sP3QpFOPXFKiV6WyyUZOZq7QckAALCIWsboqmBSCmSBuhmu7zWAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDSWsP3Q9UB8LOqlm2qPSI1I1hrMUxAALDIWsboqmBSDMfLLzKxG5CAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDS2sP3Sx3bGrVcOszgvY2LNcJAQ2nAALFIWsboqmBSKeJAAHCBdZbCAEAAwIAA3gAAz0E"
+    }
+   ],
    "title": "Срочно сотилади ховли",
    "cat": "estate",
    "price": "44 000 у.е.",
