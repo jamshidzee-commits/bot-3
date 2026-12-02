@@ -1,5 +1,5 @@
 {
- "offset": 422276104,
+ "offset": 422276111,
  "next_id": 17,
  "admin": "339489226",
  "users": {
@@ -746,13 +746,36 @@
    "photos": []
   },
   "339489226": {
-   "step": "land",
-   "photos": [],
+   "step": "photos",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDlmsP34L-oYynjPkgR9DcIWV2TdpsAALbIWsboqmBSCFdT7nc7KclAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDmGsP34rxASWS-mRe6a46yo7t9B4DAALcIWsboqmBSM2TRZxjQ3TkAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDmmsP35G-T3PfK4KJfGihbuy0PytCAALdIWsboqmBSDBuSBGPmaMzAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDnGsP35g0K-xyrX8qj1i0ZkURhuQoAALeIWsboqmBSLMm9AW92KiQAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDnmsP355k13ohTeyid6NYFLGHL4yWAALfIWsboqmBSG97GKkTD4dWAQADAgADeAADPQQ"
+    }
+   ],
    "title": "Onix LT 2 pazitisiya",
    "cat": "auto",
    "price": "8900$",
    "reg": "tashobl",
-   "addr": "Ташкент, Алмазарский район"
+   "addr": "Ташкент, Алмазарский район",
+   "land": "Ташкент, Алмазарский район",
+   "info": "Onix LT 2 pazitsiya Yili 2023 Prabegi 34000 km Kraskasi toza Yaxshi balon chexol poliklari bor"
   }
  },
  "edit": {},
