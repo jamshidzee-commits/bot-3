@@ -1,6 +1,6 @@
 {
- "offset": 422276033,
- "next_id": 14,
+ "offset": 422276040,
+ "next_id": 15,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -578,23 +578,53 @@
     "chat": -1005726577808,
     "msg": 38
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "339489226": {
-   "step": "photos",
-   "photos": [],
+  "14": {
+   "uid": "339489226",
+   "uname": "",
    "title": "Срочно продаётся участок 10 сотки! Ещё дом с хорошим ремонтом!",
    "cat": "estate",
    "price": "38 000 у.е.",
    "reg": "tashobl",
    "addr": "Янгиюль, Ташкентская область",
    "land": "909056336",
-   "info": "Срочно продаётся! Участок 10 сотки! Дом с хорошим ремонтом! Газ, вода и электричество есть! Цена договорная!"
+   "loc": null,
+   "info": "Срочно продаётся! Участок 10 сотки! Дом с хорошим ремонтом! Газ, вода и электричество есть! Цена договорная!",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDH2sP2w5i2yBOBD-SNsb0rbt-xFyWAAK4IWsboqmBSJe8HO1oYqrHAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDIWsP2xU1TrCH5CkaurKyr_wJAot2AAK5IWsboqmBSCZJLnfBt5LwAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDIWsP2xU1TrCH5CkaurKyr_wJAot2AAK5IWsboqmBSCZJLnfBt5LwAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDJWsP2yiUYc0-u-rNba1tqwEspJTSAAK6IWsboqmBSDsv6iPjKIBNAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDJ2sP2zL5QJJzlRwh6vhicgABUjU6TQACuyFrG6KpgUjvwwR3VNf5CQEAAwIAA3gAAz0E"
+    }
+   ],
+   "status": "pending",
+   "ts": 1796201282,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrD9tCT8qLQ2HxrgjG_gf702MRkWRQqmCnWwaKrhhKLcqlbovbsIZAiU0u-SRCtAgkZ2oOpXfr2iImZllNSeY-vc86iQ==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
