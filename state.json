@@ -1,5 +1,5 @@
 {
- "offset": 422275983,
+ "offset": 422275984,
  "next_id": 12,
  "admin": "339489226",
  "users": {
@@ -495,15 +495,6 @@
   "8283070351": {
    "step": "title",
    "photos": []
-  },
-  "339489226": {
-   "step": "land",
-   "photos": [],
-   "title": "UY sotiladi Arzon narxda",
-   "cat": "estate",
-   "price": "25 000 у.е.",
-   "reg": "tashobl",
-   "addr": "Янгиюль"
   }
  },
  "edit": {},
