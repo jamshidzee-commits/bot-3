@@ -1,5 +1,5 @@
 {
- "offset": 422276119,
+ "offset": 422276121,
  "next_id": 18,
  "admin": "339489226",
  "users": {
@@ -111,6 +111,17 @@
    "uname": "Santehnikboss",
    "fname": "Plumbers",
    "guide_seen": true
+  },
+  "6369360754": {
+   "lang": "ru",
+   "link": null,
+   "invited": [],
+   "unlocked": false,
+   "used_inv": [],
+   "pass_until": 0,
+   "pass_used": 0,
+   "uname": "",
+   "fname": "Uzbek"
   }
  },
  "ads": {
