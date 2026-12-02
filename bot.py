@@ -709,10 +709,7 @@ def send_to_admin(aid, ad, phone, frm):
         print("admin topilmadi")
         return
     send_media(int(adm), ad["photos"])
-    who = f'<a href="tg://user?id={frm["id"]}">{e(frm.get("first_name") or "user")}</a>'
-    if frm.get("username"):
-        who += f" (@{e(frm['username'])})"
-    body = f"🆕 Новое объявление #{aid}\nАвтор: {who}\n\n{build_caption(ad, phone)}"
+    body = f"🆕 Новое объявление #{aid}\n\n{build_caption(ad, phone)}"
     api("sendMessage", chat_id=int(adm), text=body, parse_mode="HTML", disable_web_page_preview=True,
         reply_markup={"inline_keyboard": [[{"text": "✅ Одобрить", "callback_data": f"ap:{aid}"},
                                             {"text": "❌ Отклонить", "callback_data": f"rj:{aid}"}]]})
