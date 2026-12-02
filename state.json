@@ -1,5 +1,5 @@
 {
- "offset": 422276009,
+ "offset": 422276013,
  "next_id": 13,
  "admin": "339489226",
  "users": {
@@ -536,13 +536,27 @@
    "photos": []
   },
   "339489226": {
-   "step": "land",
-   "photos": [],
+   "step": "photos",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIC0msP1bZ7O27u7373951PD-Um8JX-AAKUIWsboqmBSKAfVSnKYGIJAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIC1GsP1b7CpvwjL0pUaiPdINgPQTK_AAKVIWsboqmBSMSwcT1MfeJLAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIC2GsP1dEHy6GZpfgfzgZoU7YK5tiIAAKXIWsboqmBSI0Z5BzbpkIgAQADAgADeQADPQQ"
+    }
+   ],
    "title": "УЙ СОТИЛАДИ! Уй 3 хонали, участка ери йўқ. Янгийўл шаҳри",
    "cat": "estate",
    "price": "24 000 у.е.",
    "reg": "tashobl",
-   "addr": "Янгийўл шаҳри, Заря маҳалласида жойлашган."
+   "addr": "Янгийўл шаҳри, Заря маҳалласида жойлашган.",
+   "land": "Пул зарурлиги сабабли арзон нархда сотилмоқда. Уйнинг пулига 1 хонали квартирага алмаштириш ҳам мумкин."
   }
  },
  "edit": {},
