@@ -1,5 +1,5 @@
 {
- "offset": 422276098,
+ "offset": 422276104,
  "next_id": 17,
  "admin": "339489226",
  "users": {
@@ -746,9 +746,13 @@
    "photos": []
   },
   "339489226": {
-   "step": "cat",
+   "step": "land",
    "photos": [],
-   "title": "Onix LT 2 pazitisiya"
+   "title": "Onix LT 2 pazitisiya",
+   "cat": "auto",
+   "price": "8900$",
+   "reg": "tashobl",
+   "addr": "Ташкент, Алмазарский район"
   }
  },
  "edit": {},
