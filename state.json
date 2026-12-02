@@ -1,5 +1,5 @@
 {
- "offset": 422276136,
+ "offset": 422276138,
  "next_id": 18,
  "admin": "339489226",
  "users": {
@@ -808,7 +808,12 @@
   },
   "339489226": {
    "step": "photos",
-   "photos": [],
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIDxmsQDvgMLjv7XKHmT28IIOMhbBAdAALlImsboqmBSPh3xPcbnniEAQADAgADeAADPQQ"
+    }
+   ],
    "title": "Жентра 2022 фулл комплект",
    "cat": "auto",
    "price": "6 200 у.е.",
