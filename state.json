@@ -1,6 +1,6 @@
 {
- "offset": 422276162,
- "next_id": 19,
+ "offset": 422276166,
+ "next_id": 20,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -130,7 +130,7 @@
    "unlocked": true,
    "used_inv": [],
    "pass_until": 1796526925.8229003,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "Doniyor_Rahmonqulov",
    "fname": "Doniyor",
    "guide_seen": true
@@ -841,23 +841,41 @@
     "chat": -1005726577808,
     "msg": 65
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "7165977097": {
-   "step": "photos",
-   "photos": [],
+  "19": {
+   "uid": "7165977097",
+   "uname": "Doniyor_Rahmonqulov",
    "title": "Vanna. Ванна. СССР",
    "cat": "home",
    "price": "250000",
    "reg": "tashobl",
    "addr": "Yangiyoʻl",
    "land": "Carvon AYoQSh",
-   "info": "Vanna sotiladi. Holati yaxshi. SSSR. Klishtirib beramiz ozgina."
+   "loc": null,
+   "info": "Vanna sotiladi. Holati yaxshi. SSSR. Klishtirib beramiz ozgina.",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAID5WsTgqIicZ9D3NJ403okQ7am57nBAAIjKmsbjEeZSGOUtUdKC9eXAQADAgADdwADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAID5msTgqIcKOwjR6g3vsTXH5u7nTo4AAIkKmsbjEeZSELIut7aQlHlAQADAgADdwADPQQ"
+    }
+   ],
+   "status": "pending",
+   "ts": 1796440744,
+   "fname": "Doniyor",
+   "phone_enc": "gAAAAABrE4Ko3D1-hYkVZ5WYcaRu3OqIV1nSJDlYlI6zNncTwdtJIfa2CiRmN6H0--aFddPdcZUAlcfpoZggbVNKQ2PNPZ1XWg==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
