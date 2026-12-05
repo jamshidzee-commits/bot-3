@@ -1,5 +1,5 @@
 {
- "offset": 422276156,
+ "offset": 422276161,
  "next_id": 19,
  "admin": "339489226",
  "users": {
@@ -849,9 +849,14 @@
    "photos": []
   },
   "7165977097": {
-   "step": "cat",
+   "step": "info",
    "photos": [],
-   "title": "Vanna. Ванна. СССР"
+   "title": "Vanna. Ванна. СССР",
+   "cat": "home",
+   "price": "250000",
+   "reg": "tashobl",
+   "addr": "Yangiyoʻl",
+   "land": "Carvon AYoQSh"
   }
  },
  "edit": {},
