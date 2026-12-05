@@ -1,5 +1,5 @@
 {
- "offset": 422276166,
+ "offset": 422276169,
  "next_id": 20,
  "admin": "339489226",
  "users": {
@@ -864,12 +864,18 @@
      "f": "AgACAgIAAxkBAAID5msTgqIcKOwjR6g3vsTXH5u7nTo4AAIkKmsbjEeZSELIut7aQlHlAQADAgADdwADPQQ"
     }
    ],
-   "status": "pending",
+   "status": "live",
    "ts": 1796440744,
    "fname": "Doniyor",
    "phone_enc": "gAAAAABrE4Ko3D1-hYkVZ5WYcaRu3OqIV1nSJDlYlI6zNncTwdtJIfa2CiRmN6H0--aFddPdcZUAlcfpoZggbVNKQ2PNPZ1XWg==",
-   "chan_ids": [],
-   "group": null
+   "chan_ids": [
+    72,
+    73
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 66
+   }
   }
  },
  "drafts": {
