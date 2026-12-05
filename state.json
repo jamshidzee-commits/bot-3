@@ -1,5 +1,5 @@
 {
- "offset": 422276161,
+ "offset": 422276162,
  "next_id": 19,
  "admin": "339489226",
  "users": {
@@ -849,14 +849,15 @@
    "photos": []
   },
   "7165977097": {
-   "step": "info",
+   "step": "photos",
    "photos": [],
    "title": "Vanna. Ванна. СССР",
    "cat": "home",
    "price": "250000",
    "reg": "tashobl",
    "addr": "Yangiyoʻl",
-   "land": "Carvon AYoQSh"
+   "land": "Carvon AYoQSh",
+   "info": "Vanna sotiladi. Holati yaxshi. SSSR. Klishtirib beramiz ozgina."
   }
  },
  "edit": {},
