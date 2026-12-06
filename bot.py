@@ -215,6 +215,7 @@ def save():
 
 S = load()
 S.setdefault("vip_codes", {})
+S.setdefault("apost", {})   # admin: kanalga tez joylash uchun tayyorlanayotgan post
 
 
 def user(uid):
@@ -737,6 +738,34 @@ def send_to_admin(aid, ad, phone, frm):
                                             {"text": "❌ Отклонить", "callback_data": f"rj:{aid}"}]]})
 
 
+
+# ---------------------------------------------------------------- admin: video + tavsif -> kanalga tugma
+def admin_caption(text):
+    """Admin matnini kanal uchun chiroyli qiladi: birinchi qator qalin, oxirida kanalga havola."""
+    lines = [l.rstrip() for l in (text or "").strip().splitlines()]
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    if not lines:
+        return ""
+    foot = ('👆👆👆 <a href="%s">Kanalga o\'tish / Перейти в канал</a>' % CHANNEL_LINK) if CHANNEL_LINK else "👆👆👆 OLDI SOTDI"
+    body = [f"🔥 <b>{e(lines[0].strip())}</b>"] + [e(l) for l in lines[1:]]
+    return "\n".join(body).strip() + "\n\n" + foot
+
+
+APOST_KB = {"inline_keyboard": [[{"text": "📢 Kanalga yuborish", "callback_data": "cs:go"}],
+                                [{"text": "❌ Bekor qilish", "callback_data": "cs:no"}]]}
+
+
+def apost_preview(uid):
+    ap = S["apost"].get(uid)
+    cap = admin_caption(ap["text"])
+    if len(cap) > 1024:
+        return api("sendMessage", chat_id=int(uid), text=f"⚠️ Текст слишком длинный для подписи ({len(cap)} > 1024). Сократите описание и отправьте видео заново.")
+    ap["cap"] = cap
+    api("sendMessage", chat_id=int(uid), text="👀 Так пост будет выглядеть в канале:")
+    send_media(int(uid), ap["items"], cap, APOST_KB if len(ap["items"]) == 1 else None)
+
+
 # ---------------------------------------------------------------- admin: tasdiqlash / rad etish
 def publish(aid):
     ad = S["ads"].get(aid)
@@ -831,6 +860,18 @@ def on_callback(cb):
             city_list(uid, reg, cat)
     elif data == "bk":
         api("sendMessage", chat_id=int(uid), text=tr(uid, "city_pick"), reply_markup=reg_kb(uid, "br:"))
+    elif data.startswith("cs:") and is_admin(uid):
+        ap = S["apost"].get(uid)
+        if data == "cs:no" or not ap:
+            S["apost"].pop(uid, None)
+            return api("sendMessage", chat_id=int(uid), text="❌ Отменено.")
+        ids = send_media(CHANNEL, ap["items"], ap.get("cap") or None, SELL_MARKUP)
+        S["apost"].pop(uid, None)
+        if ids:
+            url = f"{CHANNEL_LINK}/{ids[0]}" if CHANNEL_LINK else ""
+            api("sendMessage", chat_id=int(uid), text="✅ Опубликовано в канале." + (f"\n{url}" if url else ""), disable_web_page_preview=True)
+        else:
+            api("sendMessage", chat_id=int(uid), text="⚠️ Не удалось опубликовать (проверьте права бота в канале).")
     elif data.startswith("ap:") and is_admin(uid):
         ok = publish(data[3:])
         api("editMessageReplyMarkup", chat_id=msg["chat"]["id"], message_id=msg["message_id"],
@@ -1024,6 +1065,18 @@ def on_message(m):
         return
     if uid in S["drafts"]:
         return draft_message(uid, m)
+    if is_admin(uid) and (m.get("video") or m.get("photo") or m.get("animation")):
+        # admin video/rasm + tavsif yuboradi -> "Kanalga yuborish" tugmasi bilan ko'rib chiqish
+        it = ({"t": "video", "f": m["video"]["file_id"]} if m.get("video")
+              else {"t": "photo", "f": m["photo"][-1]["file_id"]} if m.get("photo")
+              else {"t": "video", "f": m["animation"]["file_id"]})
+        S["apost"][uid] = {"items": [it], "text": (m.get("caption") or "").strip()}
+        if S["apost"][uid]["text"]:
+            return apost_preview(uid)
+        return api("sendMessage", chat_id=int(uid), text="✍️ Теперь отправьте описание одним сообщением (первая строка будет заголовком).")
+    if is_admin(uid) and uid in S["apost"] and not S["apost"][uid]["text"] and text and text not in all_labels("btn_new"):
+        S["apost"][uid]["text"] = text
+        return apost_preview(uid)
     if text in all_labels("btn_new"):
         send_guide(uid)
         if not ensure_pass(uid):
