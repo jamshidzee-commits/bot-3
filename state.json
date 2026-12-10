@@ -1,5 +1,5 @@
 {
- "offset": 422276242,
+ "offset": 422276244,
  "next_id": 20,
  "admin": "339489226",
  "users": {
@@ -46,8 +46,8 @@
     "834699247",
     "3749536"
    ],
-   "pass_until": 1796024113.4391234,
-   "pass_used": 1,
+   "pass_until": 1796975639.844016,
+   "pass_used": 0,
    "uname": "Jimmyjim1212",
    "fname": "Jimmy",
    "vip": true,
@@ -880,6 +880,10 @@
  },
  "drafts": {
   "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "6908278807": {
    "step": "title",
    "photos": []
   }
