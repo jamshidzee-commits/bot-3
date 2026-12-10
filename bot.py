@@ -487,9 +487,9 @@ def clean(s, n):
 def build_caption(ad, phone=None, sold=False):
     emoji, _, _, tag = CATS[ad["cat"]]
     title = e(ad["title"])
-    foot = ('👆👆👆 <a href="%s">Kanalga o\'tish / Перейти в канал</a>' % CHANNEL_LINK) if CHANNEL_LINK else "👆👆👆 OLDI SOTDI"
+    foot = ('👉 <a href="%s">🛍 <b>Oldi Sotdi — kanal</b></a>' % CHANNEL_LINK) if CHANNEL_LINK else "👉 🛍 <b>Oldi Sotdi — kanal</b>"
     if sold:
-        return f"{T['uz']['sold_label']} / {T['ru']['sold_label']}\n\n{emoji} <s>{title}</s>\n💰 <s>{e(ad['price'])}</s>\n\n#{tag}\n{foot}"
+        return f"{T['uz']['sold_label']} / {T['ru']['sold_label']}\n\n{emoji} <s>{title}</s>\n💰 <s>{e(ad['price'])}</s>\n\n#{tag}\n\n{foot}"
     lines = [f"{emoji} <b>{title}</b>", "", f"💰 Narxi: {e(ad['price'])}"]
     svc = ad.get("svc") if ad["cat"] == "service" else None
     if svc in ("visit", "both"):
@@ -510,7 +510,7 @@ def build_caption(ad, phone=None, sold=False):
     lines.append(f"📞 Tel: {e(phone)}")
     if ad.get("uname"):
         lines.append(f"✍️ Telegram: @{e(ad['uname'])}")
-    lines += ["", f"#{tag}" + (f" #{rg[2]}" if rg else ""), foot]
+    lines += ["", f"#{tag}" + (f" #{rg[2]}" if rg else ""), "", foot]
     return "\n".join(lines)
 
 
@@ -747,7 +747,7 @@ def admin_caption(text):
         lines.pop(0)
     if not lines:
         return ""
-    foot = ('👆👆👆 <a href="%s">Kanalga o\'tish / Перейти в канал</a>' % CHANNEL_LINK) if CHANNEL_LINK else "👆👆👆 OLDI SOTDI"
+    foot = ('👉 <a href="%s">🛍 <b>Oldi Sotdi — kanal</b></a>' % CHANNEL_LINK) if CHANNEL_LINK else "👉 🛍 <b>Oldi Sotdi — kanal</b>"
     body = [f"🔥 <b>{e(lines[0].strip())}</b>"] + [e(l) for l in lines[1:]]
     return "\n".join(body).strip() + "\n\n" + foot
 
