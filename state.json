@@ -1,5 +1,5 @@
 {
- "offset": 422276281,
+ "offset": 422276282,
  "next_id": 21,
  "admin": "339489226",
  "users": {
@@ -958,7 +958,7 @@
   "https://t.me/+1fwZwXZ0Ar0yNGVi": "6908278807",
   "https://t.me/+yvULm-Cbx204YTgy": "8283070351"
  },
- "admin_wait": null,
+ "admin_wait": "20",
  "logo_id": "AgACAgIAAxkDAANDawh8ES7Atw1N4nWypgNqxQOmFyIAAuEjaxvr5EFI8Cy17f1dem4BAAMCAAN5AAM9BA",
  "vip_codes": {},
  "guide_id": "BAACAgIAAxkDAAIBQWsKmIOsXwqxUcMKrk9wXqF027a4AAKUrQACsXRYSBwRyMJL3NFcPQQ",
