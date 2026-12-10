@@ -1,6 +1,6 @@
 {
- "offset": 422276271,
- "next_id": 20,
+ "offset": 422276281,
+ "next_id": 21,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -47,7 +47,7 @@
     "3749536"
    ],
    "pass_until": 1796975639.844016,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "Jimmyjim1212",
    "fname": "Jimmy",
    "vip": true,
@@ -876,16 +876,10 @@
     "chat": -1005726577808,
     "msg": 66
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "6908278807": {
-   "step": "photos",
-   "photos": [],
+  "20": {
+   "uid": "6908278807",
+   "uname": "Jimmyjim1212",
    "title": "2 хонали уй сотилади, 2 этаж 4 этажли дом",
    "cat": "estate",
    "price": "40000$",
@@ -896,7 +890,54 @@
     41.106238,
     69.046262
    ],
-   "info": "Холати зўр, яна келишамиз"
+   "info": "Холати зўр, яна келишамиз",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEL2saXbhxNVv1cJY_Y2EJkpOr8ch4AAK2I2sb2crRSHjlqBR_W1B2AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEMGsaXbgWNnnKEubu-gAB6tc6uRDS1AACtyNrG9nK0UhyTK3ANTlGyQEAAwIAA3kAAz0E"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEMWsaXbhsKcpNwA_K3GRLmeKpEYPMAAK4I2sb2crRSEUKmNHfRGY3AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEMmsaXbiHdlzYH-lY_i-jT15pmiqHAAK5I2sb2crRSAABEtspBMFQOAEAAwIAA3kAAz0E"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEM2saXbh7MVfmY8_CxHFuojWQ7VjOAAK6I2sb2crRSKegxX4Jnl_yAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIENGsaXbjHzwqpgyZmR6ljzE8_JMDDAAK7I2sb2crRSD54Ec3vuB76AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIENWsaXbh28agds3zUUxBVidVxyAnyAAK8I2sb2crRSIDTci_bonwYAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIENmsaXbgiDIsuZ8eoMIPhqgKogbbKAAK9I2sb2crRSGxFAAETVPbooQEAAwIAA3kAAz0E"
+    }
+   ],
+   "status": "pending",
+   "ts": 1796890051,
+   "fname": "Jimmy",
+   "phone_enc": "gAAAAABrGl3DxvEyOXoTa7PS5GYGNXoPd485zYx0myHs91E37Hbv-mrDPCgSDe-TmYCcL5-GcSKGfdIFej70fE0wNyIcCdVcaw==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
