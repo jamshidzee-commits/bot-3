@@ -1,5 +1,5 @@
 {
- "offset": 422276256,
+ "offset": 422276262,
  "next_id": 20,
  "admin": "339489226",
  "users": {
@@ -884,8 +884,12 @@
    "photos": []
   },
   "6908278807": {
-   "step": "title",
-   "photos": []
+   "step": "addr",
+   "photos": [],
+   "title": "2 хонали уй сотилади, 2 этаж 4 этажли дом",
+   "cat": "estate",
+   "price": "40000$",
+   "reg": "tashobl"
   }
  },
  "edit": {},
