@@ -1,5 +1,5 @@
 {
- "offset": 422276309,
+ "offset": 422276316,
  "next_id": 22,
  "admin": "339489226",
  "users": {
@@ -998,12 +998,22 @@
      "f": "AgACAgIAAxkBAAIEbGsbsJyZkeDVpxdcH6MJeN0FtdUBAAI_Jmsb_W_ZSPmUjUbTfIFLAQADAgADeQADPQQ"
     }
    ],
-   "status": "pending",
+   "status": "live",
    "ts": 1796976851,
    "fname": "N.Shaxnoz",
    "phone_enc": "gAAAAABrG7DTsC7pIxomXGn1Fb4OZUDL5CsU5fgdpqer3leU1Fwq3Qw_Rvu7092RIaikMQ0xyFxWTmEZFqpCUIW6tdGw_RnmAw==",
-   "chan_ids": [],
-   "group": null
+   "chan_ids": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 70
+   }
   }
  },
  "drafts": {
