@@ -1,6 +1,6 @@
 {
- "offset": 422276303,
- "next_id": 21,
+ "offset": 422276308,
+ "next_id": 22,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -149,12 +149,12 @@
   },
   "5669628750": {
    "lang": "uz",
-   "link": null,
+   "link": "https://t.me/+0sBI4QHDjIY4ZTAy",
    "invited": [],
    "unlocked": true,
    "used_inv": [],
    "pass_until": 1797062907.6257424,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "Medik_85",
    "fname": "N.Shaxnoz",
    "guide_seen": true
@@ -956,19 +956,22 @@
    "phone_enc": "gAAAAABrGl3DxvEyOXoTa7PS5GYGNXoPd485zYx0myHs91E37Hbv-mrDPCgSDe-TmYCcL5-GcSKGfdIFej70fE0wNyIcCdVcaw==",
    "chan_ids": [],
    "group": null
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "8083230382": {
-   "step": "title",
-   "photos": []
-  },
-  "5669628750": {
-   "step": "photos",
+  "21": {
+   "uid": "5669628750",
+   "uname": "Medik_85",
+   "title": "Сумка куйлак",
+   "cat": "clothes",
+   "price": "300.000. 900.000",
+   "reg": "jizzakh",
+   "addr": "Ш .рашидов туман",
+   "land": "",
+   "loc": [
+    40.152729,
+    67.800428
+   ],
+   "info": "Келишамиз",
+   "svc": null,
    "photos": [
     {
      "t": "photo",
@@ -989,19 +992,28 @@
     {
      "t": "photo",
      "f": "AgACAgIAAxkBAAIEbWsbsJx7ZZ7aJ1_xn6Qp9iwcj6zHAAJAJmsb_W_ZSPXapsr_VtIcAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEbGsbsJyZkeDVpxdcH6MJeN0FtdUBAAI_Jmsb_W_ZSPmUjUbTfIFLAQADAgADeQADPQQ"
     }
    ],
-   "title": "Сумка куйлак",
-   "cat": "clothes",
-   "price": "300.000. 900.000",
-   "reg": "jizzakh",
-   "addr": "Ш .рашидов туман",
-   "land": "",
-   "loc": [
-    40.152729,
-    67.800428
-   ],
-   "info": "Келишамиз"
+   "status": "pending",
+   "ts": 1796976851,
+   "fname": "N.Shaxnoz",
+   "phone_enc": "gAAAAABrG7DTsC7pIxomXGn1Fb4OZUDL5CsU5fgdpqer3leU1Fwq3Qw_Rvu7092RIaikMQ0xyFxWTmEZFqpCUIW6tdGw_RnmAw==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "8083230382": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
@@ -1020,7 +1032,8 @@
  },
  "links": {
   "https://t.me/+1fwZwXZ0Ar0yNGVi": "6908278807",
-  "https://t.me/+yvULm-Cbx204YTgy": "8283070351"
+  "https://t.me/+yvULm-Cbx204YTgy": "8283070351",
+  "https://t.me/+0sBI4QHDjIY4ZTAy": "5669628750"
  },
  "admin_wait": "20",
  "logo_id": "AgACAgIAAxkDAANDawh8ES7Atw1N4nWypgNqxQOmFyIAAuEjaxvr5EFI8Cy17f1dem4BAAMCAAN5AAM9BA",
