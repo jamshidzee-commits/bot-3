@@ -1,5 +1,5 @@
 {
- "offset": 422276283,
+ "offset": 422276286,
  "next_id": 21,
  "admin": "339489226",
  "users": {
@@ -133,6 +133,18 @@
    "pass_used": 1,
    "uname": "Doniyor_Rahmonqulov",
    "fname": "Doniyor",
+   "guide_seen": true
+  },
+  "8083230382": {
+   "lang": "uz",
+   "link": null,
+   "invited": [],
+   "unlocked": true,
+   "used_inv": [],
+   "pass_until": 1797061840.5800998,
+   "pass_used": 0,
+   "uname": "",
+   "fname": "QOBILBOY",
    "guide_seen": true
   }
  },
@@ -936,6 +948,10 @@
  },
  "drafts": {
   "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "8083230382": {
    "step": "title",
    "photos": []
   }
