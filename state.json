@@ -1,5 +1,5 @@
 {
- "offset": 422276290,
+ "offset": 422276294,
  "next_id": 21,
  "admin": "339489226",
  "users": {
@@ -968,8 +968,12 @@
    "photos": []
   },
   "5669628750": {
-   "step": "title",
-   "photos": []
+   "step": "addr",
+   "photos": [],
+   "title": "Сумка куйлак",
+   "cat": "clothes",
+   "price": "300.000. 900.000",
+   "reg": "jizzakh"
   }
  },
  "edit": {},
