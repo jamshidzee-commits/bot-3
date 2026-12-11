@@ -1,5 +1,5 @@
 {
- "offset": 422276287,
+ "offset": 422276290,
  "next_id": 21,
  "admin": "339489226",
  "users": {
@@ -145,6 +145,18 @@
    "pass_used": 0,
    "uname": "",
    "fname": "QOBILBOY",
+   "guide_seen": true
+  },
+  "5669628750": {
+   "lang": "uz",
+   "link": null,
+   "invited": [],
+   "unlocked": true,
+   "used_inv": [],
+   "pass_until": 1797062907.6257424,
+   "pass_used": 0,
+   "uname": "Medik_85",
+   "fname": "N.Shaxnoz",
    "guide_seen": true
   }
  },
@@ -952,6 +964,10 @@
    "photos": []
   },
   "8083230382": {
+   "step": "title",
+   "photos": []
+  },
+  "5669628750": {
    "step": "title",
    "photos": []
   }
