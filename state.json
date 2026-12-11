@@ -1,5 +1,5 @@
 {
- "offset": 422276298,
+ "offset": 422276303,
  "next_id": 21,
  "admin": "339489226",
  "users": {
@@ -969,7 +969,28 @@
   },
   "5669628750": {
    "step": "photos",
-   "photos": [],
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEaWsbsJzsFn9gT2BcxJ-CuKDB_M06AAI8Jmsb_W_ZSHSPlGPPW6_tAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEamsbsJzXaKK4grKADoULxzTxZd-ZAAI9Jmsb_W_ZSCCJfPg3mSPkAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEa2sbsJwkqMVAtFSjN0YUIwy54qlxAAI-Jmsb_W_ZSEht1tODEJ8fAQADAgADeAADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEbGsbsJyZkeDVpxdcH6MJeN0FtdUBAAI_Jmsb_W_ZSPmUjUbTfIFLAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEbWsbsJx7ZZ7aJ1_xn6Qp9iwcj6zHAAJAJmsb_W_ZSPXapsr_VtIcAQADAgADeQADPQQ"
+    }
+   ],
    "title": "Сумка куйлак",
    "cat": "clothes",
    "price": "300.000. 900.000",
