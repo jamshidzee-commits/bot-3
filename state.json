@@ -1,5 +1,5 @@
 {
- "offset": 422276326,
+ "offset": 422276329,
  "next_id": 22,
  "admin": "339489226",
  "users": {
@@ -1038,10 +1038,13 @@
    "photos": []
   },
   "2112564437": {
-   "step": "price",
+   "step": "land",
    "photos": [],
    "title": "Кардиган куйлак сотилади",
-   "cat": "clothes"
+   "cat": "clothes",
+   "price": "200000",
+   "reg": "tashobl",
+   "addr": "Янгийул шахар"
   }
  },
  "edit": {},
