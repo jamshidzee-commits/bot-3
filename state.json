@@ -1,5 +1,5 @@
 {
- "offset": 422276322,
+ "offset": 422276326,
  "next_id": 22,
  "admin": "339489226",
  "users": {
@@ -163,12 +163,13 @@
    "lang": "uz",
    "link": null,
    "invited": [],
-   "unlocked": false,
+   "unlocked": true,
    "used_inv": [],
-   "pass_until": 0,
+   "pass_until": 1797168188.5411704,
    "pass_used": 0,
    "uname": "rkhmnnnv",
-   "fname": "rkh"
+   "fname": "rkh",
+   "guide_seen": true
   }
  },
  "ads": {
@@ -1035,6 +1036,12 @@
   "8083230382": {
    "step": "title",
    "photos": []
+  },
+  "2112564437": {
+   "step": "price",
+   "photos": [],
+   "title": "Кардиган куйлак сотилади",
+   "cat": "clothes"
   }
  },
  "edit": {},
