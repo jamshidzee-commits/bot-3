@@ -1,6 +1,6 @@
 {
- "offset": 422276330,
- "next_id": 22,
+ "offset": 422276338,
+ "next_id": 23,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -166,7 +166,7 @@
    "unlocked": true,
    "used_inv": [],
    "pass_until": 1797168188.5411704,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "rkhmnnnv",
    "fname": "rkh",
    "guide_seen": true
@@ -1026,6 +1026,44 @@
     "chat": -1005726577808,
     "msg": 70
    }
+  },
+  "22": {
+   "uid": "2112564437",
+   "uname": "rkhmnnnv",
+   "title": "Кардиган куйлак сотилади",
+   "cat": "clothes",
+   "price": "200000",
+   "reg": "tashobl",
+   "addr": "Янгийул шахар",
+   "land": "",
+   "loc": [
+    41.106357,
+    69.04617
+   ],
+   "info": "Олинган ва умуман кийилмаган",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEm2sdS3DhnY1qHQcf2pAkSb8uiGj-AAI4K2sbZ9fxSG6_ylFhDF1JAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIEnGsdS3B4TglulKwlAQVVij2aOLQ4AAI5K2sbZ9fxSNnqn8K6PSztAQADAgADeQADPQQ"
+    }
+   ],
+   "status": "live",
+   "ts": 1797081974,
+   "fname": "rkh",
+   "phone_enc": "gAAAAABrHUt23wxqlFU1pi1wRW_BcANnNGCXhXn-0IYVRvXtEUJBaP4qUqkozLGiTKptZWYSSZTXySTCGVOkGCW_ysvwFNfORA==",
+   "chan_ids": [
+    82,
+    83
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 76
+   }
   }
  },
  "drafts": {
@@ -1036,20 +1074,6 @@
   "8083230382": {
    "step": "title",
    "photos": []
-  },
-  "2112564437": {
-   "step": "info",
-   "photos": [],
-   "title": "Кардиган куйлак сотилади",
-   "cat": "clothes",
-   "price": "200000",
-   "reg": "tashobl",
-   "addr": "Янгийул шахар",
-   "land": "",
-   "loc": [
-    41.106357,
-    69.04617
-   ]
   }
  },
  "edit": {},
