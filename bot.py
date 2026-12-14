@@ -59,7 +59,7 @@ T = {
         "lang_prompt": "Tilni tanlang / Выберите язык",
         "welcome": "Assalomu alaykum! 👋\nBu yerda e'lon berishingiz mumkin. Pastdagi tugmalardan foydalaning.",
         "btn_new": "➕ E'lon berish", "btn_my": "📋 E'lonlarim", "btn_link": "🔗 Taklif havolam", "btn_lang": "🌐 Til / Язык",
-        "btn_share": "📤 Do'stlarga yuborish", "btn_cancel": "❌ Bekor qilish", "btn_skip": "⏭ O'tkazib yuborish", "btn_done": "✅ Tayyor", "btn_phone": "📞 Raqamni yuborish",
+        "btn_share": "📤 Do'stlarga yuborish", "btn_cancel": "❌ Bekor qilish", "btn_back": "⬅️ Orqaga", "btn_skip": "⏭ O'tkazib yuborish", "btn_done": "✅ Tayyor", "btn_phone": "📞 Raqamni yuborish",
         "locked": "🔒 E'lon berish uchun kanalga {n} ta odamni taklif qiling.\n\nSizning havolangiz:\n{link}\n\nHozircha: {k}/{n}\nOdamlar shu havola orqali kanalga qo'shilishi va kanalda qolishi kerak.",
         "unlocked": "🎉 Tabriklaymiz! {n} ta odam qo'shildi. Endi {h} soat ichida {m} tagacha e'lon berishingiz mumkin. Keyin yana e'lon berish uchun qaytadan {n} ta yangi odam taklif qilish kerak.",
         "warn": "ℹ️ Eslatma: kanalga {n} ta odamni taklif qilsangiz, {h} soat ichida {m} tagacha e'lon bera olasiz (hozircha {k}/{n}). Avval formani to'ldiring, odamlar qo'shilgach e'lon avtomatik tekshirishga ketadi.",
@@ -114,7 +114,7 @@ T = {
         "lang_prompt": "Tilni tanlang / Выберите язык",
         "welcome": "Здравствуйте! 👋\nЗдесь можно подать объявление. Пользуйтесь кнопками ниже.",
         "btn_new": "➕ Подать объявление", "btn_my": "📋 Мои объявления", "btn_link": "🔗 Моя ссылка", "btn_lang": "🌐 Til / Язык",
-        "btn_share": "📤 Отправить друзьям", "btn_cancel": "❌ Отмена", "btn_skip": "⏭ Пропустить", "btn_done": "✅ Готово", "btn_phone": "📞 Отправить номер",
+        "btn_share": "📤 Отправить друзьям", "btn_cancel": "❌ Отмена", "btn_back": "⬅️ Назад", "btn_skip": "⏭ Пропустить", "btn_done": "✅ Готово", "btn_phone": "📞 Отправить номер",
         "locked": "🔒 Чтобы подать объявление, пригласите в канал {n} человек.\n\nВаша ссылка:\n{link}\n\nПока: {k}/{n}\nЛюди должны вступить в канал по этой ссылке и остаться в нём.",
         "unlocked": "🎉 Поздравляем! Вступили {n} человек. Теперь в течение {h} часов можно подать до {m} объявлений. Чтобы подавать дальше, нужно снова пригласить {n} новых человек.",
         "warn": "ℹ️ Напоминание: если пригласите в канал {n} человек, то в течение {h} часов сможете подать до {m} объявлений (пока {k}/{n}). Сначала заполните форму, а когда люди вступят, объявление автоматически уйдёт на проверку.",
@@ -261,12 +261,20 @@ def cancel_kb(uid):
     return {"keyboard": [[{"text": tr(uid, "btn_cancel")}]], "resize_keyboard": True}
 
 
+def nav_row(uid):
+    return [{"text": tr(uid, "btn_back")}, {"text": tr(uid, "btn_cancel")}]
+
+
+def back_kb(uid):
+    return {"keyboard": [nav_row(uid)], "resize_keyboard": True}
+
+
 def photo_kb(uid):
-    return {"keyboard": [[{"text": tr(uid, "btn_done")}], [{"text": tr(uid, "btn_cancel")}]], "resize_keyboard": True}
+    return {"keyboard": [[{"text": tr(uid, "btn_done")}], nav_row(uid)], "resize_keyboard": True}
 
 
 def skip_kb(uid):
-    return {"keyboard": [[{"text": tr(uid, "btn_skip")}], [{"text": tr(uid, "btn_cancel")}]], "resize_keyboard": True}
+    return {"keyboard": [[{"text": tr(uid, "btn_skip")}], nav_row(uid)], "resize_keyboard": True}
 
 
 def to_info(uid, d):
@@ -275,12 +283,12 @@ def to_info(uid, d):
 
 
 def land_kb(uid):
-    return {"keyboard": [[{"text": tr(uid, "btn_loc"), "request_location": True}], [{"text": tr(uid, "btn_cancel")}]],
+    return {"keyboard": [[{"text": tr(uid, "btn_loc"), "request_location": True}], nav_row(uid)],
             "resize_keyboard": True}
 
 
 def phone_kb(uid):
-    return {"keyboard": [[{"text": tr(uid, "btn_phone"), "request_contact": True}], [{"text": tr(uid, "btn_cancel")}]],
+    return {"keyboard": [[{"text": tr(uid, "btn_phone"), "request_contact": True}], nav_row(uid)],
             "resize_keyboard": True}
 
 
@@ -522,7 +530,7 @@ def norm_phone(p):
 # ---------------------------------------------------------------- forma
 def start_draft(uid):
     S["drafts"][str(uid)] = {"step": "title", "photos": []}
-    say(uid, "ask_title", kb=cancel_kb(uid))
+    say(uid, "ask_title", kb=back_kb(uid))
 
 
 def cat_kb(uid, prefix="ct:"):
@@ -558,7 +566,7 @@ def after_region(uid, d):
         d["addr"], d["land"] = "", ""
         return to_info(uid, d)
     d["step"] = "addr"
-    say(uid, "ask_addr_shop" if d.get("cat") == "service" else "ask_addr")
+    say(uid, "ask_addr_shop" if d.get("cat") == "service" else "ask_addr", kb=back_kb(uid))
 
 
 def live_url(ad):
@@ -606,10 +614,58 @@ def cancel(uid):
     say(uid, "cancelled", kb=menu_kb(uid))
 
 
+def go_back(uid, d):
+    """Formada bir qadam orqaga. Kiritilgan ma'lumotlar saqlanadi."""
+    step = d["step"]
+    svc = d.get("cat") == "service"
+
+    def inline(key, kb):  # inline tugmali savol: avval pastdagi klaviaturani Orqaga/Bekor qilishga almashtiramiz
+        api("sendMessage", chat_id=int(uid), text="⬅️", reply_markup=back_kb(uid))
+        say(uid, key, kb=kb)
+
+    if step == "title":
+        return cancel(uid)
+    if step == "cat":
+        d["step"] = "title"
+        return say(uid, "ask_title", kb=back_kb(uid))
+    if step == "price":
+        d["step"] = "cat"
+        return inline("ask_cat", cat_kb(uid))
+    if step == "svc":
+        d["step"] = "price"
+        return say(uid, "ask_price", kb=back_kb(uid))
+    if step == "reg":
+        if svc:
+            d["step"] = "svc"
+            return inline("ask_svc", svc_kb(uid))
+        d["step"] = "price"
+        return say(uid, "ask_price", kb=back_kb(uid))
+    if step == "addr":
+        d["step"] = "reg"
+        return inline("ask_reg", reg_kb(uid))
+    if step == "land":
+        d["step"] = "addr"
+        return say(uid, "ask_addr_shop" if svc else "ask_addr", kb=back_kb(uid))
+    if step == "info":
+        if d.get("svc") == "visit":
+            d["step"] = "reg"
+            return inline("ask_reg", reg_kb(uid))
+        d["step"] = "land"
+        d.pop("loc", None)
+        return say(uid, "ask_land", kb=land_kb(uid))
+    if step == "photos":
+        return to_info(uid, d)
+    if step == "phone":
+        d["step"] = "photos"
+        return say(uid, "ask_photo", kb=photo_kb(uid), m=MAX_PHOTOS)
+
+
 def draft_message(uid, m):
     d = S["drafts"][str(uid)]
     step = d["step"]
     text = (m.get("text") or "").strip()
+    if text in all_labels("btn_back"):
+        return go_back(uid, d)
     if step == "land" and m.get("location"):  # mo'ljal o'rniga joylashuv
         d["land"] = ""
         d["loc"] = [round(m["location"]["latitude"], 6), round(m["location"]["longitude"], 6)]
@@ -833,7 +889,9 @@ def on_callback(cb):
         if d and d["step"] == "cat" and data[3:] in CATS:
             d["cat"] = data[3:]
             d["step"] = "price"
-            say(uid, "ask_price")
+            if data[3:] != "service":
+                d.pop("svc", None)
+            say(uid, "ask_price", kb=back_kb(uid))
     elif data.startswith("sv:"):
         d = S["drafts"].get(uid)
         if d and d["step"] == "svc" and data[3:] in ("visit", "shop", "both"):
