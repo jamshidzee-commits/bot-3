@@ -1,5 +1,5 @@
 {
- "offset": 422277419,
+ "offset": 422277427,
  "next_id": 25,
  "admin": "339489226",
  "users": {
@@ -1180,13 +1180,36 @@
    "photos": []
   },
   "339489226": {
-   "step": "land",
-   "photos": [],
+   "step": "phone",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFGmsf-YEUaOaq3CpftoNOkSgU9aWbAALIJmsbWxoBSa9yZynWPtB2AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFG2sf-YFJd6t55fKgmPJRGMvYLwOEAALJJmsbWxoBSRj5LXy_6PoTAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFHGsf-YFWXzmrAAHJz-fkKazEOntEcAACyiZrG1saAUm6ydXb9ZBUtAEAAwIAA3kAAz0E"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFHWsf-YG3-8bSJ_yLaYrMd0E0_aJGAALLJmsbWxoBSesv0xh6h9naAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFHmsf-YGMaWm3AAFjd2F8o_RdQL9dvQACzCZrG1saAUmR3cuamWfaSgEAAwIAA3kAAz0E"
+    }
+   ],
    "title": "Chevrolet Menlo, 2022 г.",
    "cat": "auto",
    "price": "14200$",
    "reg": "tashkent",
-   "addr": "Яшнабадский район"
+   "addr": "Яшнабадский район",
+   "land": "Яшнабадский район",
+   "info": "Продается Шевроле менло 2022 года пробег 139700 запас хода 518 км по заводу на данный момент 360 км проезжает краска родная Chevrolet Menlo — объявление в разделе «Chevrolet» (Транспорт). Местоположение: Яшнабадский район, Ташкент."
   }
  },
  "edit": {},
