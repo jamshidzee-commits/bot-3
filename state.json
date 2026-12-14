@@ -1,5 +1,5 @@
 {
- "offset": 422277361,
+ "offset": 422277365,
  "next_id": 23,
  "admin": "339489226",
  "users": {
@@ -1075,10 +1075,14 @@
    "photos": []
   },
   "339489226": {
-   "step": "price",
+   "step": "info",
    "photos": [],
    "title": "KIa sanet 2024 yil kiraskasi toza",
-   "cat": "auto"
+   "cat": "auto",
+   "price": "12 950$",
+   "reg": "tashkent",
+   "addr": "Ташкент, Алмазарский район",
+   "land": "Ташкент, Алмазарский район"
   }
  },
  "edit": {},
