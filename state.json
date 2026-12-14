@@ -1,5 +1,5 @@
 {
- "offset": 422277395,
+ "offset": 422277405,
  "next_id": 24,
  "admin": "339489226",
  "users": {
@@ -1125,14 +1125,40 @@
    "photos": []
   },
   "339489226": {
-   "step": "info",
-   "photos": [],
+   "step": "phone",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIE82sf8u3zPzRcud7EN02_0jtdVhQlAAJrJmsbWxoBSVqI1P6SVyjPAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIE9Gsf8u1z938mSgPv4v4g0-m5CMBDAAJsJmsbWxoBSc5maVXM5396AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIE9Wsf8u3BLcP3ajglCP5Agejpv5JTAAJtJmsbWxoBSTlcN8fnug3ZAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIE9msf8u35CYcH43nhqAqlFB1UAf-oAAJuJmsbWxoBSafjJspawVrKAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIE92sf8u0SrlEFRTmIzdDePLE6xdawAAJvJmsbWxoBSUCjJohjRqg_AQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIE-Gsf8u3R_gbk0joBbkC8j7oV1tieAAJwJmsbWxoBSU8rrnXaWQsZAQADAgADeQADPQQ"
+    }
+   ],
    "title": "Bodo car luyang",
    "cat": "auto",
    "price": "6500$",
    "reg": "tashkent",
    "addr": "Тоашкент вилояти, Ташморе",
-   "land": "Ташморе"
+   "land": "Ташморе",
+   "info": "Bodo car Lition akm 300km Tezlik 100km/s 360g kamera Pechka konditsoner Lupa fara datchik 6 oy garantiya Об объявлении Bodo car luyang — объявление в разделе «Другие» (Транспорт). Местоположение: Ташморе, Ташкентская область."
   }
  },
  "edit": {},
