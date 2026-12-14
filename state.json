@@ -1,6 +1,6 @@
 {
- "offset": 422277372,
- "next_id": 23,
+ "offset": 422277379,
+ "next_id": 24,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -1063,19 +1063,19 @@
     "chat": -1005726577808,
     "msg": 76
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "8083230382": {
-   "step": "title",
-   "photos": []
-  },
-  "339489226": {
-   "step": "phone",
+  "23": {
+   "uid": "339489226",
+   "uname": "",
+   "title": "KIa sanet 2024 yil kiraskasi toza",
+   "cat": "auto",
+   "price": "12 950$",
+   "reg": "tashkent",
+   "addr": "Ташкент, Алмазарский район",
+   "land": "Ташкент, Алмазарский район",
+   "loc": null,
+   "info": "KIa sanet 2024 yil kiraskasi toza, Yurgan masofasi 15560 KM halol, Binzinda, Год выпуска 2024 Пробег 15 560 км Коробка передач Автоматическая Цвет Серый Объем двигателя 1 500 см³",
+   "svc": null,
    "photos": [
     {
      "t": "photo",
@@ -1098,13 +1098,31 @@
      "f": "AgACAgIAAxkBAAIEzGsf6RLi6Zo1-wYg4g06ZrJEgrPeAAIOJmsbWxoBSS0NDDoYIk-cAQADAgADeQADPQQ"
     }
    ],
-   "title": "KIa sanet 2024 yil kiraskasi toza",
-   "cat": "auto",
-   "price": "12 950$",
-   "reg": "tashkent",
-   "addr": "Ташкент, Алмазарский район",
-   "land": "Ташкент, Алмазарский район",
-   "info": "KIa sanet 2024 yil kiraskasi toza, Yurgan masofasi 15560 KM halol, Binzinda, Год выпуска 2024 Пробег 15 560 км Коробка передач Автоматическая Цвет Серый Объем двигателя 1 500 см³"
+   "status": "live",
+   "ts": 1797253436,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrH-k89E99GYGdAZ64snqqiY5IbHiM6YLPcynwn9saz1P2bFoIbis1jOdbyiKwAMJNbqyFUH-KNyGlIqOnnwTpEKZpuw==",
+   "chan_ids": [
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 82
+   }
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "8083230382": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
