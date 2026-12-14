@@ -1,5 +1,5 @@
 {
- "offset": 422277383,
+ "offset": 422277390,
  "next_id": 24,
  "admin": "339489226",
  "users": {
@@ -1123,6 +1123,14 @@
   "8083230382": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "addr",
+   "photos": [],
+   "title": "Bodo car luyang",
+   "cat": "auto",
+   "price": "6500$",
+   "reg": "tashkent"
   }
  },
  "edit": {},
