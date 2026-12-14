@@ -1,5 +1,5 @@
 {
- "offset": 422277413,
+ "offset": 422277416,
  "next_id": 25,
  "admin": "339489226",
  "users": {
@@ -1178,6 +1178,12 @@
   "8083230382": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "price",
+   "photos": [],
+   "title": "Chevrolet Menlo, 2022 г.",
+   "cat": "auto"
   }
  },
  "edit": {},
