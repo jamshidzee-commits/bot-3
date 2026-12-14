@@ -1,5 +1,5 @@
 {
- "offset": 422277357,
+ "offset": 422277361,
  "next_id": 23,
  "admin": "339489226",
  "users": {
@@ -47,7 +47,7 @@
     "3749536"
    ],
    "pass_until": 1796975639.844016,
-   "pass_used": 1,
+   "pass_used": 0,
    "uname": "Jimmyjim1212",
    "fname": "Jimmy",
    "vip": true,
@@ -962,10 +962,9 @@
      "f": "AgACAgIAAxkBAAIENmsaXbgiDIsuZ8eoMIPhqgKogbbKAAK9I2sb2crRSGxFAAETVPbooQEAAwIAA3kAAz0E"
     }
    ],
-   "status": "pending",
+   "status": "rejected",
    "ts": 1796890051,
    "fname": "Jimmy",
-   "phone_enc": "gAAAAABrGl3DxvEyOXoTa7PS5GYGNXoPd485zYx0myHs91E37Hbv-mrDPCgSDe-TmYCcL5-GcSKGfdIFej70fE0wNyIcCdVcaw==",
    "chan_ids": [],
    "group": null
   },
@@ -1074,6 +1073,12 @@
   "8083230382": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "price",
+   "photos": [],
+   "title": "KIa sanet 2024 yil kiraskasi toza",
+   "cat": "auto"
   }
  },
  "edit": {},
@@ -1095,7 +1100,7 @@
   "https://t.me/+yvULm-Cbx204YTgy": "8283070351",
   "https://t.me/+0sBI4QHDjIY4ZTAy": "5669628750"
  },
- "admin_wait": "20",
+ "admin_wait": null,
  "logo_id": "AgACAgIAAxkDAANDawh8ES7Atw1N4nWypgNqxQOmFyIAAuEjaxvr5EFI8Cy17f1dem4BAAMCAAN5AAM9BA",
  "vip_codes": {},
  "guide_id": "BAACAgIAAxkDAAIBQWsKmIOsXwqxUcMKrk9wXqF027a4AAKUrQACsXRYSBwRyMJL3NFcPQQ",
