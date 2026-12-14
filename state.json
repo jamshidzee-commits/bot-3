@@ -1,5 +1,5 @@
 {
- "offset": 422277416,
+ "offset": 422277419,
  "next_id": 25,
  "admin": "339489226",
  "users": {
@@ -1180,10 +1180,13 @@
    "photos": []
   },
   "339489226": {
-   "step": "price",
+   "step": "land",
    "photos": [],
    "title": "Chevrolet Menlo, 2022 г.",
-   "cat": "auto"
+   "cat": "auto",
+   "price": "14200$",
+   "reg": "tashkent",
+   "addr": "Яшнабадский район"
   }
  },
  "edit": {},
