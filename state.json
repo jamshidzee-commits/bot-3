@@ -1,5 +1,5 @@
 {
- "offset": 422277463,
+ "offset": 422277467,
  "next_id": 26,
  "admin": "339489226",
  "users": {
@@ -1239,13 +1239,20 @@
    "photos": []
   },
   "339489226": {
-   "step": "land",
-   "photos": [],
+   "step": "phone",
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFSGsnnTqcu1njHKl8_f7Ie3Ui5yVrAALHJ2sbNnVASQb3Qp6X_6XIAQADAgADeQADPQQ"
+    }
+   ],
    "title": "Chevrolet Matiz, 2010 г.",
    "cat": "auto",
    "price": "1600$",
    "reg": "tashkent",
-   "addr": "Shayxontoxur tumani"
+   "addr": "Shayxontoxur tumani",
+   "land": "Shayxontoxur tumani",
+   "info": "Mejigar bor 4 ta balon yaxshi Old morda alishgan Orqada yengil udari bor Yurib turgan moshina Tablo alishgan 179.000 km Avvalgi tablosi qancha yurgani nomalum uzila uchun tekshirib olasilar Faqat o'z nomiga o'tkizib olish kerak"
   }
  },
  "edit": {},
