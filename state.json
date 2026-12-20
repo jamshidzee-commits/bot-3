@@ -1,5 +1,5 @@
 {
- "offset": 422277460,
+ "offset": 422277463,
  "next_id": 26,
  "admin": "339489226",
  "users": {
@@ -1239,10 +1239,13 @@
    "photos": []
   },
   "339489226": {
-   "step": "price",
+   "step": "land",
    "photos": [],
    "title": "Chevrolet Matiz, 2010 г.",
-   "cat": "auto"
+   "cat": "auto",
+   "price": "1600$",
+   "reg": "tashkent",
+   "addr": "Shayxontoxur tumani"
   }
  },
  "edit": {},
