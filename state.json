@@ -1,6 +1,6 @@
 {
- "offset": 422277467,
- "next_id": 26,
+ "offset": 422277470,
+ "next_id": 27,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -1227,6 +1227,36 @@
     "chat": -1005726577808,
     "msg": 95
    }
+  },
+  "26": {
+   "uid": "339489226",
+   "uname": "",
+   "title": "Chevrolet Matiz, 2010 г.",
+   "cat": "auto",
+   "price": "1600$",
+   "reg": "tashkent",
+   "addr": "Shayxontoxur tumani",
+   "land": "Shayxontoxur tumani",
+   "loc": null,
+   "info": "Mejigar bor 4 ta balon yaxshi Old morda alishgan Orqada yengil udari bor Yurib turgan moshina Tablo alishgan 179.000 km Avvalgi tablosi qancha yurgani nomalum uzila uchun tekshirib olasilar Faqat o'z nomiga o'tkizib olish kerak",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFSGsnnTqcu1njHKl8_f7Ie3Ui5yVrAALHJ2sbNnVASQb3Qp6X_6XIAQADAgADeQADPQQ"
+    }
+   ],
+   "status": "live",
+   "ts": 1797758304,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrJ51guYhbqUKmYMpLE8htFW8JUKErQOV_BH-noFEjAgIW4-MiquzTGij8Xy2zMIjwWuxcIf6CjWpgKK_AKAYEyCHTug==",
+   "chan_ids": [
+    105
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 105
+   }
   }
  },
  "drafts": {
@@ -1237,22 +1267,6 @@
   "8083230382": {
    "step": "title",
    "photos": []
-  },
-  "339489226": {
-   "step": "phone",
-   "photos": [
-    {
-     "t": "photo",
-     "f": "AgACAgIAAxkBAAIFSGsnnTqcu1njHKl8_f7Ie3Ui5yVrAALHJ2sbNnVASQb3Qp6X_6XIAQADAgADeQADPQQ"
-    }
-   ],
-   "title": "Chevrolet Matiz, 2010 г.",
-   "cat": "auto",
-   "price": "1600$",
-   "reg": "tashkent",
-   "addr": "Shayxontoxur tumani",
-   "land": "Shayxontoxur tumani",
-   "info": "Mejigar bor 4 ta balon yaxshi Old morda alishgan Orqada yengil udari bor Yurib turgan moshina Tablo alishgan 179.000 km Avvalgi tablosi qancha yurgani nomalum uzila uchun tekshirib olasilar Faqat o'z nomiga o'tkizib olish kerak"
   }
  },
  "edit": {},
