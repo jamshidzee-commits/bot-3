@@ -1,5 +1,5 @@
 {
- "offset": 422277457,
+ "offset": 422277460,
  "next_id": 26,
  "admin": "339489226",
  "users": {
@@ -1237,6 +1237,12 @@
   "8083230382": {
    "step": "title",
    "photos": []
+  },
+  "339489226": {
+   "step": "price",
+   "photos": [],
+   "title": "Chevrolet Matiz, 2010 г.",
+   "cat": "auto"
   }
  },
  "edit": {},
