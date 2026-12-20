@@ -1,5 +1,5 @@
 {
- "offset": 422277455,
+ "offset": 422277457,
  "next_id": 26,
  "admin": "339489226",
  "users": {
@@ -336,10 +336,9 @@
      "f": "AgACAgIAAxkBAAPUawmjOsjbVbTP9hFI0p6h67zy30sAAvQjaxvr5FFIXVNz2rfOzZEBAAMCAAN5AAM9BA"
     }
    ],
-   "status": "pending",
+   "status": "deleted",
    "ts": 1795793739,
    "fname": "Jimmy",
-   "phone_enc": "gAAAAABrCaNL9enar_23_xgrw14GknGgrI00tV7r-9EXEggmD7hdb_yZjtgQtZkuuOBbqc6hZHJ9ZYF2eHa2l2X8L5yjNrvsVQ==",
    "chan_ids": [],
    "group": null
   },
@@ -437,10 +436,9 @@
      "f": "AgACAgIAAxkBAAIBzGsL1r8rkjz6kID6amUv_Tkg3sryAAI7H2sbgqFhSJcSKAkE0itJAQADAgADeQADPQQ"
     }
    ],
-   "status": "live",
+   "status": "sold",
    "ts": 1795938006,
    "fname": "Jimmy",
-   "phone_enc": "gAAAAABrC9bWu3yv_RP8OJK4ukp5zNnhzNOWyFWvoX6ndBikzU4n3XGwHq8KC83zyAJNG-eheYF6n-9ovuEG0b4-Eb0a9Ev05Q==",
    "chan_ids": [
     33,
     34,
