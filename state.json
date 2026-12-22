@@ -1,5 +1,5 @@
 {
- "offset": 422277499,
+ "offset": 422277501,
  "next_id": 28,
  "admin": "339489226",
  "users": {
@@ -1314,8 +1314,10 @@
    "photos": []
   },
   "339489226": {
-   "step": "title",
-   "photos": []
+   "step": "price",
+   "photos": [],
+   "title": "Bolalar uchun Dinozavr-trek 2 tasi 1 da o‘yin to‘plami, 12 ta mashinacha bilan",
+   "cat": "other"
   }
  },
  "edit": {},
