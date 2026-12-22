@@ -1,5 +1,5 @@
 {
- "offset": 422277516,
+ "offset": 422277520,
  "next_id": 29,
  "admin": "339489226",
  "users": {
@@ -1332,12 +1332,19 @@
      "f": "AgACAgIAAxkBAAIFkmsqfswvBqZfE0rwbne7sXlHOvCvAAKcKGsbv8lZST1onrhNNcHNAQADAgADeQADPQQ"
     }
    ],
-   "status": "pending",
+   "status": "live",
    "ts": 1797947096,
    "fname": "Jamshid",
    "phone_enc": "gAAAAABrKn7YqLZ6mLEJ6yE1qQKjKJC5EZ2h5DoJJxFUqYfQF3itWSUOHErdEVW3VqXKEEZpUGVKq6sY8T7zDEHlFCIsTiYa_w==",
-   "chan_ids": [],
-   "group": null
+   "chan_ids": [
+    111,
+    112,
+    113
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 111
+   }
   }
  },
  "drafts": {
