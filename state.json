@@ -1,5 +1,5 @@
 {
- "offset": 422277504,
+ "offset": 422277505,
  "next_id": 28,
  "admin": "339489226",
  "users": {
@@ -1314,13 +1314,18 @@
    "photos": []
   },
   "339489226": {
-   "step": "land",
+   "step": "info",
    "photos": [],
    "title": "Bolalar uchun Dinozavr-trek 2 tasi 1 da o‘yin to‘plami, 12 ta mashinacha bilan",
    "cat": "other",
    "price": "220 000 so'm",
    "reg": "tashobl",
-   "addr": "Yangiyo'l shahar"
+   "addr": "Yangiyo'l shahar",
+   "land": "",
+   "loc": [
+    41.106238,
+    69.046262
+   ]
   }
  },
  "edit": {},
