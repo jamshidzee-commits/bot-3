@@ -1,6 +1,6 @@
 {
- "offset": 422277509,
- "next_id": 28,
+ "offset": 422277516,
+ "next_id": 29,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -1302,6 +1302,42 @@
     "chat": -1005726577808,
     "msg": 106
    }
+  },
+  "28": {
+   "uid": "339489226",
+   "uname": "jamzee",
+   "title": "Bolalar uchun Dinozavr-trek 2 tasi 1 da o‘yin to‘plami, 12 ta mashinacha bilan",
+   "cat": "other",
+   "price": "220 000 so'm",
+   "reg": "tashobl",
+   "addr": "Yangiyo'l shahar",
+   "land": "",
+   "loc": [
+    41.106238,
+    69.046262
+   ],
+   "info": "2 tasi 1 da: avtotashuvchi va poyga treki. Dinozavr shaklidagi yorqin va qiziqarli dizayn. To‘plamda 12 ta o‘yinchoq mashinacha. Bosish orqali ishlaydigan ishga tushirish mexanizmi. Avtomobil va dinozavrlarni yaxshi ko‘radigan bolalar uchun ajoyib sovg‘a.",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFkGsqfsx6KfvTdPw2o1OxxkAySRk5AAKaKGsbv8lZSSTiCPxq_hInAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFkWsqfswvr42jk6sCvSlw9UFA772nAAKbKGsbv8lZSdEalqBIFj3gAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFkmsqfswvBqZfE0rwbne7sXlHOvCvAAKcKGsbv8lZST1onrhNNcHNAQADAgADeQADPQQ"
+    }
+   ],
+   "status": "pending",
+   "ts": 1797947096,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrKn7YqLZ6mLEJ6yE1qQKjKJC5EZ2h5DoJJxFUqYfQF3itWSUOHErdEVW3VqXKEEZpUGVKq6sY8T7zDEHlFCIsTiYa_w==",
+   "chan_ids": [],
+   "group": null
   }
  },
  "drafts": {
@@ -1312,20 +1348,6 @@
   "8083230382": {
    "step": "title",
    "photos": []
-  },
-  "339489226": {
-   "step": "info",
-   "photos": [],
-   "title": "Bolalar uchun Dinozavr-trek 2 tasi 1 da o‘yin to‘plami, 12 ta mashinacha bilan",
-   "cat": "other",
-   "price": "220 000 so'm",
-   "reg": "tashobl",
-   "addr": "Yangiyo'l shahar",
-   "land": "",
-   "loc": [
-    41.106238,
-    69.046262
-   ]
   }
  },
  "edit": {},
