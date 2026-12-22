@@ -1,6 +1,6 @@
 {
- "offset": 422277483,
- "next_id": 27,
+ "offset": 422277494,
+ "next_id": 28,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -1257,6 +1257,51 @@
     "chat": -1005726577808,
     "msg": 105
    }
+  },
+  "27": {
+   "uid": "339489226",
+   "uname": "",
+   "title": "Срочно уй сотилади Янгийул 10 сотих 4 хона 47000 нархи",
+   "cat": "estate",
+   "price": "47000$",
+   "reg": "tashobl",
+   "addr": "Янгийул тумани (стаханов)",
+   "land": "Стаханов",
+   "loc": null,
+   "info": "Срочно уй сотилади Янгийул Куштепада, 10 сотих 4 хона, Газ Су всет бор, кучалар асфалт килинган, Иппадромгачан 13 км. яхши махалла, нархи 47000.",
+   "svc": null,
+   "photos": [
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFZWsqMyxdFW7nhBXZSbVmhKB5OAXcAAJXJmsbv8lZSYH4GREekM7dAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFZmsqMywrGX20bk5rvaAHWttlCwABTQACWCZrG7_JWUkrzTwcWAaLlgEAAwIAA3kAAz0E"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFZ2sqMyxLeQJ0V20Lsu5y43RnEbTeAAJZJmsbv8lZSbyWwTJWhNJOAQADAgADeQADPQQ"
+    },
+    {
+     "t": "photo",
+     "f": "AgACAgIAAxkBAAIFaGsqMyxRNAEhr5JTC_O46idKKHROAAJaJmsbv8lZSVxdrUMa0XtPAQADAgADeQADPQQ"
+    }
+   ],
+   "status": "live",
+   "ts": 1797927762,
+   "fname": "Jamshid",
+   "phone_enc": "gAAAAABrKjNS-obQQCKLz38ArRMKS96TwvW86BcyFTTepcQHM-4fU6dVXKcfuO3HtxReErlfq0z0sUh6c-D7gDHFZ3trCc6kpA==",
+   "chan_ids": [
+    106,
+    107,
+    108,
+    109
+   ],
+   "group": {
+    "chat": -1005726577808,
+    "msg": 106
+   }
   }
  },
  "drafts": {
@@ -1267,17 +1312,6 @@
   "8083230382": {
    "step": "title",
    "photos": []
-  },
-  "339489226": {
-   "step": "photos",
-   "photos": [],
-   "title": "Срочно уй сотилади Янгийул 10 сотих 4 хона 47000 нархи",
-   "cat": "estate",
-   "price": "47000$",
-   "reg": "tashobl",
-   "addr": "Янгийул тумани (стаханов)",
-   "land": "Стаханов",
-   "info": "Срочно уй сотилади Янгийул Куштепада, 10 сотих 4 хона, Газ Су всет бор, кучалар асфалт килинган, Иппадромгачан 13 км. яхши махалла, нархи 47000."
   }
  },
  "edit": {},
