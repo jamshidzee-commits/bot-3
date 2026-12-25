@@ -1,6 +1,6 @@
 {
- "offset": 422277550,
- "next_id": 29,
+ "offset": 422277551,
+ "next_id": 30,
  "admin": "339489226",
  "users": {
   "339489226": {
@@ -107,7 +107,7 @@
    "unlocked": true,
    "used_inv": [],
    "pass_until": 1798264278.01906,
-   "pass_used": 0,
+   "pass_used": 1,
    "uname": "Santehnikboss",
    "fname": "Plumbers",
    "guide_seen": true
@@ -1345,19 +1345,19 @@
     "chat": -1005726577808,
     "msg": 111
    }
-  }
- },
- "drafts": {
-  "8283070351": {
-   "step": "title",
-   "photos": []
   },
-  "8083230382": {
-   "step": "title",
-   "photos": []
-  },
-  "8997158382": {
-   "step": "phone",
+  "29": {
+   "uid": "8997158382",
+   "uname": "Santehnikboss",
+   "title": "Ремонт аристонов чистка",
+   "cat": "other",
+   "price": "200тыс чистка",
+   "reg": "tashobl",
+   "addr": "г Янгиюль",
+   "land": "Базар",
+   "loc": null,
+   "info": "",
+   "svc": null,
    "photos": [
     {
      "t": "photo",
@@ -1392,13 +1392,22 @@
      "f": "AgACAgIAAxkBAAIFvWsuBMf60JP6O1PdwBzxDQ8-A2baAAItKmsbfwYhSb8_NR8nLvrIAQADAgADeQADPQQ"
     }
    ],
-   "title": "Ремонт аристонов чистка",
-   "cat": "other",
-   "price": "200тыс чистка",
-   "reg": "tashobl",
-   "addr": "г Янгиюль",
-   "land": "Базар",
-   "info": ""
+   "status": "pending",
+   "ts": 1798178011,
+   "fname": "Plumbers",
+   "phone_enc": "gAAAAABrLgTbU-Ge9Zlkzuu-FsAvqw8lrATQIcIgxsqMn2iWC1-8rK1hmGwjUm4jZHj6SSQV9oNx24CcYqqqTE6nwvPdyS8aog==",
+   "chan_ids": [],
+   "group": null
+  }
+ },
+ "drafts": {
+  "8283070351": {
+   "step": "title",
+   "photos": []
+  },
+  "8083230382": {
+   "step": "title",
+   "photos": []
   }
  },
  "edit": {},
