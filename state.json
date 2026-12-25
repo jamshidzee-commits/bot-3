@@ -1,5 +1,5 @@
 {
- "offset": 422277528,
+ "offset": 422277533,
  "next_id": 29,
  "admin": "339489226",
  "users": {
@@ -1357,8 +1357,13 @@
    "photos": []
   },
   "8997158382": {
-   "step": "title",
-   "photos": []
+   "step": "land",
+   "photos": [],
+   "title": "Ремонт аристонов чистка",
+   "cat": "other",
+   "price": "200тыс чистка",
+   "reg": "tashobl",
+   "addr": "г Янгиюль"
   }
  },
  "edit": {},
